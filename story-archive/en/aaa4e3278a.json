@@ -7,6 +7,12 @@
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
    "verified": false
+  },
+  {
+   "article": "https://english.pnn.ps/news/48407",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": false
   }
  ],
  "date": "2026-11-28T13:46:29+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "aaa4e3278a",
- "score": 45.14,
+ "score": 44.84,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
