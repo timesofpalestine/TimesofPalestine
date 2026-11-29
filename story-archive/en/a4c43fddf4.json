@@ -1,0 +1,33 @@
+{
+ "brief": "Settlers damaged crops belonging to Palestinian farmers after grazing livestock on agricultural land in al-Mugheir, the Ma'an news agency reported. The incident marks the latest in a pattern of settler encroachments on Palestinian-owned territory in the West Bank village.\n\nThe destruction of crops compounds economic losses already suffered by residents whose land has been subject to repeated grazing by settler herds. Such incidents have become frequent in areas where Israeli settlements are located near Palestinian communities.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173025.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-29T09:50:28+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173025.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "a4c43fddf4",
+ "score": 49.95,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Settlers destroy Palestinian crops after grazing livestock on village land"
+}
