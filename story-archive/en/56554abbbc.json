@@ -6,7 +6,13 @@
    "article": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-11-28T19:46:28+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "56554abbbc",
- "score": 44.52,
+ "score": 44.21,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
