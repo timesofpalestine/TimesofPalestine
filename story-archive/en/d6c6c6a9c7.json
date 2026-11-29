@@ -9,6 +9,12 @@
    "verified": true
   },
   {
+   "article": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+   "name": "UN News",
+   "url": "https://news.un.org/",
+   "verified": true
+  },
+  {
    "article": "https://zeteo.com/p/this-week-in-palestine-israel-kills-c5f",
    "name": "Zeteo",
    "url": "https://zeteo.com/",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "d6c6c6a9c7",
- "score": 41.99,
+ "score": 41.72,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
