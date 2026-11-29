@@ -6,25 +6,13 @@
    "article": "https://www.maannews.net/news/2173007.html",
    "name": "Maan Wire (EN)",
    "url": "https://www.maannews.net/",
-   "verified": true
-  },
-  {
-   "article": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
-   "name": "Al Jazeera English",
-   "url": "https://www.aljazeera.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-assault-spanish-journalist-covering-violence-against",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-11-29T07:37:00+00:00",
  "dek": "",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-westbank-b.svg",
+ "image": "/media/times-of-palestine-cover-westbank.svg",
  "lang": "en",
  "link": "https://www.maannews.net/news/2173007.html",
  "max_age_hours": 72,
@@ -37,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "8e0df428cf",
- "score": 47.39,
+ "score": 44.39,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",
