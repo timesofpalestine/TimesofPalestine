@@ -6,13 +6,7 @@
    "article": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-says-he-willing-let-eisenkot-serve-prime-minister-first",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-unity-appeal-rival-eisenkot",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "8dc78425f2",
- "score": 47.37,
+ "score": 47.2,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
