@@ -13,6 +13,12 @@
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
    "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-palestinian-man-near-nablus-occupied-west-bank",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-11-27T14:28:05+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "6efa967b07",
- "score": 37.56,
+ "score": 37.26,
  "source": "Mondoweiss",
  "source_id": "mondoweiss",
  "source_url": "https://mondoweiss.net/",

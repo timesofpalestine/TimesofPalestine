@@ -1,0 +1,45 @@
+{
+ "brief": "Eight European nations have called on the Palestinian Authority to hold elections in the first quarter of 2027, Al Jazeera English reported. The joint statement advances the timeline beyond the September date previously set by Palestinian Authority President Mahmoud Abbas.\n\nThe European countries did not specify which eight nations made the call, nor did they outline consequences should the authority fail to meet the earlier deadline. Abbas announced in 2022 that elections would take place, marking the first Palestinian general vote since 2006.",
+ "cat": "politics",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/11/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-11-29T04:40:10+00:00",
+ "dek": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b9f4b-1795923787.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "27e95d03f8",
+ "score": 49.79,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Eight European countries urge Palestinian Authority to hold elections sooner"
+}
