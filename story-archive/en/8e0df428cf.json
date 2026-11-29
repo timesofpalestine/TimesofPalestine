@@ -1,0 +1,39 @@
+{
+ "brief": "Settlers set fire to 30 vehicles in a town near Surif in Hebron, the Ma'an news agency reported. The incident marks the latest in an ongoing pattern of attacks by Israeli settlers against Palestinian property in the occupied West Bank.\n\nThe town targeted in the arson attack lies in an area where such incidents have become frequent, with settlers regularly conducting raids and destroying Palestinian-owned assets.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173007.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-assault-spanish-journalist-covering-violence-against",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-11-29T07:37:00+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173007.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "8e0df428cf",
+ "score": 49.94,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Settlers torch 30 vehicles in West Bank town near Surif"
+}
