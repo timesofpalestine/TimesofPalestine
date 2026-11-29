@@ -1,0 +1,33 @@
+{
+ "brief": "Settlers attacked a Spanish journalist near Jericho, according to Ma'an news agency. The incident was documented on video. Details of the journalist's condition and the circumstances surrounding the assault were not immediately available.\n\nThe attack occurred in an area where tensions between Palestinians and Israeli settlers remain high. Jericho and its surroundings have been a flashpoint for confrontations in recent months.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173023.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-29T09:31:46+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank-b.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173023.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "6ed0611bba",
+ "score": 46.02,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Israeli settlers assault Spanish journalist near Jericho"
+}
