@@ -1,0 +1,39 @@
+{
+ "brief": "Israeli settlers attacked a Spanish reporter in Jericho while Israeli soldiers stood by without intervening, according to Al Jazeera English. Video footage published by Telecinco shows the journalist being pushed into a wall during the incident.\n\nThe assault occurred as the reporter was covering events in the occupied Palestinian territory. The presence of Israeli troops at the scene who did not stop the attack has drawn attention to the dynamics between settlers and security forces in the area.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-assault-spanish-journalist-covering-violence-against",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-11-29T15:58:52+00:00",
+ "dek": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3d65-1795964261.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "b97bd66cf1",
+ "score": 47.95,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli settlers assault Spanish journalist as troops watch"
+}
