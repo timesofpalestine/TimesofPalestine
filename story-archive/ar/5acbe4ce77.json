@@ -6,31 +6,7 @@
    "article": "https://www.pbc.ps/878-284",
    "name": "تلفزيون فلسطين",
    "url": "https://www.pbc.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://www.maannews.net/news/2173008.html",
-   "name": "وكالة معا (حصري)",
-   "url": "https://www.maannews.net/",
-   "verified": true
-  },
-  {
-   "article": "https://felesteen.news/post/191149/%D8%AD%D9%85%D8%A7%D8%B3-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%AA%D8%B6%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A",
-   "name": "صحيفة فلسطين",
-   "url": "https://felesteen.news/",
-   "verified": true
-  },
-  {
-   "article": "https://t.me/gazaalannet/85528",
-   "name": "غزة الآن · تيليغرام",
-   "url": "https://t.me/gazaalannet",
-   "verified": true
-  },
-  {
-   "article": "https://t.me/Arabi21News/431003",
-   "name": "عربي21",
-   "url": "https://t.me/arabi21news",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-11-28T10:35:28+00:00",
@@ -49,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "5acbe4ce77",
- "score": 35.02,
+ "score": 34.85,
  "source": "تلفزيون فلسطين",
  "source_id": "pbc",
  "source_url": "https://www.pbc.ps/",
