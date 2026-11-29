@@ -9,10 +9,16 @@
    "verified": false
   },
   {
-   "article": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-unity-appeal-rival-eisenkot",
+   "article": "https://www.al-monitor.com/originals/2026/11/israel-leadership-rivals-meet-coalition-talks",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": true
   }
  ],
  "date": "2026-11-29T03:07:13+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "8dc78425f2",
- "score": 46.34,
+ "score": 46.01,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
