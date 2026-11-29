@@ -1,0 +1,33 @@
+{
+ "brief": "The Palestinian Peace Council called on Israel to freeze targeted killings in Gaza for a two-week period, the Ma'an news agency reported. The demand comes as operations in the enclave continue to generate casualties among civilians and combatants alike.\n\nThe council's call represents an attempt to secure a temporary halt to one of the deadliest aspects of the conflict, though no Israeli response to the demand has been reported.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173034.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-29T11:33:24+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-gaza.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173034.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "d7b587ee9d",
+ "score": 49.58,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Peace Council demands Israel halt Gaza assassinations for two weeks"
+}
