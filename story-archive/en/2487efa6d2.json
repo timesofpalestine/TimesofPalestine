@@ -1,0 +1,39 @@
+{
+ "brief": "Israeli fire on Monday killed three people in Gaza, including a woman and a child, according to Palestinian officials. The deaths occurred a day after Israel signaled openness to allowing an international force into the territory.\n\nThe strike came as fighting continues in the war-ravaged enclave, where Israeli operations have caused extensive civilian casualties and destruction since the conflict intensified.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-attacks-gaza-including-mother-and",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-11-30T18:30:30+00:00",
+ "dek": "Israeli fire on Monday killed a woman, a little girl and a teenager in war-ravaged Gaza, Palestinian officials said, a day after Israel took a step towards letting an international force into the territory.",
+ "dup_of": null,
+ "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-11/000_d939342.jpg?h=69f2b9d0&itok=5SuEanw4",
+ "lang": "en",
+ "link": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al-Monitor",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "2487efa6d2",
+ "score": 62.44,
+ "source": "Al-Monitor",
+ "source_id": "almonitor",
+ "source_url": "https://www.al-monitor.com/",
+ "title": "Israeli strikes kill woman, girl, teenager in Gaza"
+}
