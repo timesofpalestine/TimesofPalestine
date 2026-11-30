@@ -1,0 +1,33 @@
+{
+ "brief": "Israeli occupation forces have bulldozed Palestinian-owned land in areas east of Jerusalem, the Ma'an news agency reported. The operation targeted agricultural and residential property held by local residents in the region.\n\nDetails of the specific location, extent of the demolition, and number of Palestinians affected were not immediately available. Such land seizures have been a persistent practice in occupied Palestinian territories adjacent to Jerusalem.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173099.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-30T11:24:06+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173099.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "d75b5c3922",
+ "score": 47.78,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Israeli forces bulldoze Palestinian land east of Jerusalem"
+}
