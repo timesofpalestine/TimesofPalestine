@@ -6,13 +6,7 @@
    "article": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-attacks-gaza-including-mother-and",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-11-30T18:30:30+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "2487efa6d2",
- "score": 61.45,
+ "score": 61.17,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
