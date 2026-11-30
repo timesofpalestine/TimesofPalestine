@@ -6,13 +6,7 @@
    "article": "https://pchrgaza.org/israeli-forces-kill-35-palestinians-including-four-children-and-three-women-in-gaza-over-four-days",
    "name": "Palestinian Centre for Human Rights",
    "url": "https://pchrgaza.org/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-three-others-wounded-israeli-strike-gaza",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-11-27T19:38:20+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "c2b1944765",
- "score": 82.32,
+ "score": 82.31,
  "source": "Palestinian Centre for Human Rights",
  "source_id": "pchr",
  "source_url": "https://pchrgaza.org/",
