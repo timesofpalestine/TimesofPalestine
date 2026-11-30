@@ -1,0 +1,33 @@
+{
+ "brief": "Al Jazeera spoke with Israeli analyst Yariv Oppenheimer, who questioned the timing of Israel's approval of the International Stabilization Force, according to Al Jazeera English. Oppenheimer suggested that Netanyahu may have deliberately avoided clearing the force, raising questions about the strategic calculus behind the approval's timing.\n\nThe ISF's deployment to Lebanon has become a point of contention, with the Israeli government's handling of its approval drawing scrutiny from analysts tracking the country's military and diplomatic decisions in the region.",
+ "cat": "politics",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-30T17:14:24+00:00",
+ "dek": "Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel's approval of the ISF.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796058839.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "aa51e813cf",
+ "score": 49.6,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Netanyahu delays clearing international force deployment to Lebanon"
+}
