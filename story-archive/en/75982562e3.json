@@ -1,0 +1,33 @@
+{
+ "brief": "The United Nations Relief and Works Agency for Palestine Refugees said 84% of Gaza's population cannot access safe and affordable water, the Palestine News Network reported. The agency did not specify the timeframe or causes behind the deprivation in its statement.\n\nThe water crisis affects the vast majority of Gaza's roughly two million residents, leaving them dependent on contaminated or unaffordable supplies for basic needs.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://english.pnn.ps/news/48408",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-29T16:10:00+00:00",
+ "dek": "NEW YORK /PNN/ The United Nations Relief and Works Agency for Palestine Refugees (UNRWA) said 84% of Gaza's population cannot access safe and affordable water.",
+ "dup_of": null,
+ "image": "https://media.pnn.ps/english/storage/images/news/2026/1795968910-1963636954.png",
+ "lang": "en",
+ "link": "https://english.pnn.ps/news/48408",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Palestine News Network",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://english.pnn.ps/news/48408"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "75982562e3",
+ "score": 42.94,
+ "source": "Palestine News Network",
+ "source_id": "pnn",
+ "source_url": "https://english.pnn.ps/",
+ "title": "UNRWA reports 84% of Gaza lacks safe, affordable water"
+}
