@@ -19,6 +19,18 @@
    "name": "المركز الفلسطيني للإعلام",
    "url": "https://t.me/palinfo",
    "verified": true
+  },
+  {
+   "article": "https://t.me/maannews/38137",
+   "name": "وكالة معا (حصري)",
+   "url": "https://www.maannews.net/",
+   "verified": true
+  },
+  {
+   "article": "https://www.aljazeera.net/news/2026/11/30/%d8%b9%d8%a7%d8%ac%d9%84-%d8%aa%d8%b1%d9%85%d8%a8-%d9%84%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d9%8a%d8%ac%d8%a8-%d9%85%d8%b9%d8%b1%d9%81%d8%a9-%d9%87%d9%88%d9%8a%d8%a9?traffic_source=rss",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/",
+   "verified": false
   }
  ],
  "date": "2026-11-30T11:27:28+00:00",
@@ -37,7 +49,7 @@
  "modified": null,
  "original": false,
  "pid": "90e98fd505",
- "score": 63.52,
+ "score": 63.26,
  "source": "وكالة شهاب (حصري)",
  "source_id": "shehab",
  "source_url": "https://shehabnews.com/",
