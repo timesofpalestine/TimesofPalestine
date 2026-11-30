@@ -6,12 +6,18 @@
    "article": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
+   "verified": false
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-meet-board-peace-officials-gaza-plan",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
    "verified": true
   },
   {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-pilot-deployment-us-backed-forces-gaza-disarm-hamas",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
+   "article": "https://www.al-monitor.com/originals/2026/11/trump-meet-board-peace-officials-gaza-plan-says-source",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
    "verified": true
   }
  ],
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "7deb33e7dc",
- "score": 47.57,
+ "score": 47.34,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
