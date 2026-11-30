@@ -6,18 +6,12 @@
    "article": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": false
-  },
-  {
-   "article": "https://www.middleeasteye.net/news/israel-approves-pilot-deployment-us-backed-forces-gaza-disarm-hamas",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
    "verified": true
   },
   {
-   "article": "https://www.al-monitor.com/originals/2026/11/israel-approves-pilot-deployment-gaza-stabilisation-force",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
    "verified": true
   },
   {
@@ -43,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "6f080ec356",
- "score": 62.4,
+ "score": 62.13,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
