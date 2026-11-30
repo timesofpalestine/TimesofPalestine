@@ -6,7 +6,13 @@
    "article": "https://www.pbc.ps/878-288",
    "name": "تلفزيون فلسطين",
    "url": "https://www.pbc.ps/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.alquds.co.uk/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d9%88%d9%82%d9%81-%d8%a5%d9%85%d8%af%d8%a7%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%82%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%a7",
+   "name": "القدس العربي",
+   "url": "https://www.alquds.co.uk/",
+   "verified": true
   }
  ],
  "date": "2026-11-30T15:18:36+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "3449c70869",
- "score": 63.14,
+ "score": 62.92,
  "source": "تلفزيون فلسطين",
  "source_id": "pbc",
  "source_url": "https://www.pbc.ps/",

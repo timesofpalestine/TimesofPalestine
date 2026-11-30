@@ -6,13 +6,7 @@
    "article": "https://t.me/maannews/38142",
    "name": "Maan Wire (EN)",
    "url": "https://www.maannews.net/",
-   "verified": true
-  },
-  {
-   "article": "https://shehabnews.net/ar/post?id=171189&slug=%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%B5%D9%84%D9%86%D8%A7-%D8%A5%D9%84%D9%89-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A3%D9%85%D8%A7%D9%85%D9%86%D8%A7-%D8%A3%D9%8A%D8%A7%D9%85-%D9%85%D8%B5%D9%8A%D8%B1%D9%8A%D8%A9",
-   "name": "Shehab Wire (EN)",
-   "url": "https://shehabnews.com/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://www.al-monitor.com/originals/2026/11/eisenkot-says-israel-unity-talks-netanyahu-break-down",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "e249521b72",
- "score": 48.96,
+ "score": 48.74,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",
