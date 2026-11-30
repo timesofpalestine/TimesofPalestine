@@ -6,31 +6,25 @@
    "article": "https://www.pbc.ps/878-288",
    "name": "تلفزيون فلسطين",
    "url": "https://www.pbc.ps/",
-   "verified": true
+   "verified": false
   },
   {
-   "article": "https://www.alquds.co.uk/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d9%88%d9%82%d9%81-%d8%a5%d9%85%d8%af%d8%a7%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%88%d9%82%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%a7",
-   "name": "القدس العربي",
-   "url": "https://www.alquds.co.uk/",
-   "verified": true
-  },
-  {
-   "article": "https://t.me/QudsN/754777",
-   "name": "شبكة قدس · تيليغرام",
-   "url": "https://t.me/QudsN",
+   "article": "https://felesteen.news/post/191344/%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA-%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D8%AA%D8%A8%D9%84%D8%BA-%D8%A8%D9%88%D9%82%D9%81-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%84%D9%84%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+   "name": "صحيفة فلسطين",
+   "url": "https://felesteen.news/",
    "verified": true
   },
   {
    "article": "https://t.me/Palinfo/329858",
    "name": "المركز الفلسطيني للإعلام",
    "url": "https://t.me/palinfo",
-   "verified": false
+   "verified": true
   }
  ],
  "date": "2026-11-30T15:18:36+00:00",
  "dek": "حذرت مصادر صحية في قطاع غزة من تداعيات وقف إمدادات السولار اللازمة لتشغيل المولدات الكهربائية في المستشفيات ومراكز الرعاية الصحية ظهرت المقالة مصادر صحية تحذر: وقف السولار عن مستشفيات غزة الأربعاء يهدد حياة مئات المرضى والجرحى أولاً على تلفزيون فلسطين.",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-gaza-b-ar.svg",
+ "image": "/media/times-of-palestine-cover-gaza-ar.svg",
  "lang": "ar",
  "link": "https://www.pbc.ps/878-288",
  "max_age_hours": 72,
@@ -43,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "3449c70869",
- "score": 62.25,
+ "score": 61.92,
  "source": "تلفزيون فلسطين",
  "source_id": "pbc",
  "source_url": "https://www.pbc.ps/",
