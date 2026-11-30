@@ -9,15 +9,15 @@
    "verified": false
   },
   {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-meet-board-peace-officials-gaza-plan",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
-  },
-  {
    "article": "https://www.al-monitor.com/originals/2026/11/trump-meet-board-peace-officials-gaza-plan-says-source",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-meet-board-peace-officials-gaza-plan",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
    "verified": true
   }
  ],
@@ -37,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "7deb33e7dc",
- "score": 47.34,
+ "score": 47.15,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
