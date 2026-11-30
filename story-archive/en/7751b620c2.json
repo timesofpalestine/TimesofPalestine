@@ -6,7 +6,13 @@
    "article": "https://www.al-monitor.com/originals/2026/11/france-court-says-pro-palestinian-mep-promoted-terror-tweet",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/france-rima-hassan-sentenced-six-month-suspended-prison-term-over",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-11-30T11:30:21+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "7751b620c2",
- "score": 60.3,
+ "score": 60.08,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
