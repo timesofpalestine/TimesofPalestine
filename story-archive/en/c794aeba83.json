@@ -1,0 +1,45 @@
+{
+ "brief": "Settlers infiltrated the villages of Abouda and Al-Taybeh in Ramallah, the Ma'an news agency reported, spraying racist slogans on walls and setting fires to vehicles. The group also attempted to set fire to a church in one of the villages during the incursion.\n\nThe incidents are part of a pattern of settler violence targeting Palestinian communities in the occupied West Bank.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://t.me/maannews/38151",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": true
+  },
+  {
+   "article": "https://english.pnn.ps/news/48410",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-set-fire-church-palestinian-christian-village",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-01T07:35:44+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "https://cdn4.telesco.pe/file/eHJj-LA8nDDehuf6b0jVp6NC_gLoCfyYcXmitqg633zuZeEd3-dokvRe_GY2JCDhoxmKvoBYNVEsNRdS_A3ZLWO1WaC36OBqKdn8XfJ1e8CScgvnJKoUj0R_KHt-IuzXNh7Px70lyPxe4BOKEouRIGahPfOCJFku2cn18A6xUGeJXuuk6d0HyDKj2ukJAGgDZ6Fv22UtOtKCK0qW0wBD-IbipSDMQ_KkMm0gfZkau_Q6Vdpqz54OnN5FH08z-k84XeGSdkBkiI7YBTYaePFZFIK7AliE1X4ftADfw7oiK5BdIMsSP08wHvm57-hGlKIpMwrDz1guy1qqdNQFQjGP2Q",
+ "lang": "en",
+ "link": "https://t.me/maannews/38151",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Maan Wire (EN)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://t.me/maannews/38151"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "c794aeba83",
+ "score": 78.54,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Settlers spray racist slogans, torch vehicles in West Bank villages"
+}
