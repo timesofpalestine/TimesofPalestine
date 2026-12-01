@@ -6,12 +6,18 @@
    "article": "https://english.pnn.ps/news/48410",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-set-fire-church-palestinian-christian-village",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-01T05:38:00+00:00",
  "dek": "RAMALLAH, West Bank (PNN) Israeli settlers attacked two Palestinian towns near Ramallah early Tuesday, setting fire to a church and vehicles and spray-painting racist slogans, including “Death to Arabs,” on a church wall, local sources said.",
- "dup_of": "ef6fe00018",
+ "dup_of": null,
  "image": "https://media.pnn.ps/english/storage/images/media/2026/1796103657-23194862.jpeg",
  "lang": "en",
  "link": "https://english.pnn.ps/news/48410",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "8c9a7c1657",
- "score": 79.16,
+ "score": 77.76,
  "source": "Palestine News Network",
  "source_id": "pnn",
  "source_url": "https://english.pnn.ps/",
