@@ -13,6 +13,12 @@
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
    "verified": true
+  },
+  {
+   "article": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
+   "name": "Mondoweiss",
+   "url": "https://mondoweiss.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-01T15:33:47+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "5dd72cb398",
- "score": 78.24,
+ "score": 77.9,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
