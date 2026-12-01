@@ -1,0 +1,33 @@
+{
+ "brief": "Israeli strikes killed four people in Gaza, Al Jazeera English reported, as Britain's foreign secretary pressed Israel to remove restrictions blocking humanitarian assistance to the enclave. The UK official characterized the crisis as \"avoidable,\" signaling diplomatic pressure on Israel over its control of aid flows into Gaza.\n\nThe intervention reflects growing international concern over the humanitarian toll in Gaza amid continued military operations.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-01T18:07:44+00:00",
+ "dek": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0ef94b37cc-1796143435.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "4c8dabd6ee",
+ "score": 63.46,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli attacks kill four in Gaza as UK demands aid access"
+}
