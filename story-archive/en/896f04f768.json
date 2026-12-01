@@ -9,7 +9,13 @@
    "verified": true
   },
   {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/opinion-vietnam-south-africa-palestine-what-does-it-take-defeat",
+   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-attack-2-churches-monastery-west-bank-what-know",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-torch-churches-and-target-christian-communities-west",
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
    "verified": true
@@ -18,12 +24,6 @@
    "article": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
    "name": "Mondoweiss",
    "url": "https://mondoweiss.net/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settler-attacks-west-bank-churches-spark-outcry",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
    "verified": true
   }
  ],
@@ -43,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "896f04f768",
- "score": 76.15,
+ "score": 75.87,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
