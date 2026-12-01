@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">What Washington asked for, and what Israel approved</title>
+  <desc id="desc">A bilingual ledger of the Gaza plan on 30 November 2026: Israel approved a pilot deployment of the International Stabilization Force while continuing to block the National Committee for the Administration of Gaza and the Palestinian police, and tied reconstruction to full disarmament. Recovery funding stands at 280 million dollars secured of 2.45 billion sought.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111214"/>
+      <stop offset="1" stop-color="#1d1e21"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity=".34"/>
+    </filter>
+    <style>
+      .sans{font-family:"Libre Franklin","Arial",sans-serif}
+      .serif{font-family:"Source Serif 4","Georgia",serif}
+      .arabic{font-family:"Cairo","Arial",sans-serif}
+      .ivory{fill:#f2eee8}
+      .muted{fill:#a9a8a4}
+      .gold{fill:#c7a86b}
+      .green{fill:#5fa87e}
+      .red{fill:#d9646f}
+      .chip{font-size:15px;font-weight:800;letter-spacing:1.1px}
+      .rowen{font-size:22px;font-weight:600}
+      .rowar{font-size:20px}
+      .num{font-size:38px;font-weight:800}
+      .cap{font-size:14px}
+      .capar{font-size:14px}
+      .sect{font-size:17px;font-weight:800;letter-spacing:1.4px}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" width="22" height="900" fill="#8a1f2d"/>
+  <rect x="22" width="8" height="900" fill="#286344"/>
+
+  <text x="70" y="68" class="serif ivory" font-size="43" font-weight="800">What Washington asked for, and what Israel approved</text>
+  <text x="70" y="103" class="sans muted" font-size="20">Security Council session, 30 November 2026 — the Board of Peace's second report on Resolution 2803</text>
+  <text x="1530" y="150" class="arabic ivory" font-size="30" font-weight="800" text-anchor="end">ما طلبته واشنطن وما أقرّته إسرائيل</text>
+  <text x="1530" y="180" class="arabic muted" font-size="18" text-anchor="end">جلسة مجلس الأمن، 30 تشرين الثاني/نوفمبر 2026</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="212" width="1460" height="62" rx="12" fill="#26272b" stroke="#5fa87e" stroke-width="2"/>
+    <rect x="92" y="231" width="132" height="26" rx="7" fill="#1c3a2b"/>
+    <text x="158" y="249" class="sans green chip" text-anchor="middle">APPROVED</text>
+    <text x="248" y="251" class="sans ivory rowen">International Stabilization Force — pilot entry</text>
+    <text x="1500" y="251" class="arabic muted rowar" text-anchor="end">قوة الاستقرار الدولية: دفعة تجريبية</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="286" width="1460" height="62" rx="12" fill="#26272b" stroke="#d9646f" stroke-width="2"/>
+    <rect x="92" y="305" width="132" height="26" rx="7" fill="#3c1d22"/>
+    <text x="158" y="323" class="sans red chip" text-anchor="middle">BLOCKED</text>
+    <text x="248" y="325" class="sans ivory rowen">National Committee for the Administration of Gaza</text>
+    <text x="1500" y="325" class="arabic muted rowar" text-anchor="end">اللجنة الوطنية لإدارة غزة</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="360" width="1460" height="62" rx="12" fill="#26272b" stroke="#d9646f" stroke-width="2"/>
+    <rect x="92" y="379" width="132" height="26" rx="7" fill="#3c1d22"/>
+    <text x="158" y="397" class="sans red chip" text-anchor="middle">BLOCKED</text>
+    <text x="248" y="399" class="sans ivory rowen">Palestinian police — deployment and training in Egypt</text>
+    <text x="1500" y="399" class="arabic muted rowar" text-anchor="end">الشرطة الفلسطينية: الانتشار والتدريب</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="434" width="1460" height="62" rx="12" fill="#26272b" stroke="#c7a86b" stroke-width="2"/>
+    <rect x="92" y="453" width="132" height="26" rx="7" fill="#3a3122"/>
+    <text x="158" y="471" class="sans gold chip" text-anchor="middle">CONDITIONED</text>
+    <text x="248" y="473" class="sans ivory rowen">Reconstruction — tied to full disarmament</text>
+    <text x="1500" y="473" class="arabic muted rowar" text-anchor="end">إعادة الإعمار مشروطة بنزع السلاح</text>
+  </g>
+
+  <text x="70" y="552" class="sans gold sect">RECOVERY FUNDING, FIRST SIX MONTHS</text>
+  <text x="1530" y="552" class="arabic muted" font-size="18" text-anchor="end">تمويل التعافي في الأشهر الستة الأولى</text>
+
+  <rect x="70" y="572" width="1200" height="28" rx="6" fill="#2b2c30"/>
+  <rect x="70" y="572" width="137" height="28" rx="6" fill="#286344"/>
+  <text x="70" y="625" class="sans green" font-size="19" font-weight="800">$280m secured</text>
+  <text x="1270" y="625" class="sans muted" font-size="19" text-anchor="end">of $2.45bn sought by the Board of Peace</text>
+  <text x="1530" y="592" class="sans gold" font-size="17" font-weight="800" text-anchor="end">11%</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="662" width="280" height="150" rx="12" fill="#26272b" stroke="#3a3b40" stroke-width="1"/>
+    <text x="210" y="716" class="sans red num" text-anchor="middle">1,727</text>
+    <text x="210" y="746" class="sans ivory cap" text-anchor="middle">killed since the Oct 2025 ceasefire</text>
+    <text x="210" y="784" class="arabic muted capar" text-anchor="middle">قتلى منذ وقف إطلاق النار</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="370" y="662" width="280" height="150" rx="12" fill="#26272b" stroke="#3a3b40" stroke-width="1"/>
+    <text x="510" y="716" class="sans ivory num" text-anchor="middle">60%+</text>
+    <text x="510" y="746" class="sans ivory cap" text-anchor="middle">of Gaza under Israeli control</text>
+    <text x="510" y="784" class="arabic muted capar" text-anchor="middle">من غزة تحت السيطرة الإسرائيلية</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="670" y="662" width="280" height="150" rx="12" fill="#26272b" stroke="#3a3b40" stroke-width="1"/>
+    <text x="810" y="716" class="sans gold num" text-anchor="middle">65%</text>
+    <text x="810" y="746" class="sans ivory cap" text-anchor="middle">in tents or makeshift shelter</text>
+    <text x="810" y="784" class="arabic muted capar" text-anchor="middle">في خيام أو مآوٍ بدائية</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="970" y="662" width="280" height="150" rx="12" fill="#26272b" stroke="#3a3b40" stroke-width="1"/>
+    <text x="1110" y="716" class="sans ivory num" text-anchor="middle">74 days</text>
+    <text x="1110" y="746" class="sans ivory cap" text-anchor="middle">median wait, medical supplies</text>
+    <text x="1110" y="784" class="arabic muted capar" text-anchor="middle">وسيط انتظار الإمدادات الطبية</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1270" y="662" width="260" height="150" rx="12" fill="#26272b" stroke="#3a3b40" stroke-width="1"/>
+    <text x="1400" y="716" class="sans green num" text-anchor="middle">3</text>
+    <text x="1400" y="746" class="sans ivory cap" text-anchor="middle">states signed to contribute</text>
+    <text x="1400" y="768" class="sans muted cap" text-anchor="middle">Morocco, Kosovo, Albania</text>
+    <text x="1400" y="794" class="arabic muted capar" text-anchor="middle">دول وقّعت على المشاركة</text>
+  </g>
+
+  <text x="70" y="860" class="sans muted" font-size="15">Board of Peace and UN Security Council briefings, 30 November 2026; Palestinian Ministry of Health; UN humanitarian affairs</text>
+  <text x="1530" y="860" class="sans gold" font-size="15" font-weight="800" text-anchor="end">TIMES OF PALESTINE</text>
+</svg>
