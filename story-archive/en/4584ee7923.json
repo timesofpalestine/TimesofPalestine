@@ -1,0 +1,33 @@
+{
+ "brief": "Al Jazeera asked Palestinians in Gaza for their views on a proposed deployment of foreign stabilisation forces to the territory. The responses reflect deep concerns about foreign military intervention and its potential consequences for Palestinian sovereignty and security.\n\nThe outlet did not detail specific Palestinian statements or the scale of opposition in its summary, leaving the nature and extent of Palestinian sentiment unclear from the available information.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-01T13:42:27+00:00",
+ "dek": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Gaza-30-11-1796132571.png?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "4584ee7923",
+ "score": 49.92,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Palestinians reject proposed foreign troops for Gaza"
+}
