@@ -2,7 +2,8 @@
  "month": "2026-12",
  "desks": {
   "briefs": 7.196377,
-  "investigations": 2.237567
+  "investigations": 2.237567,
+  "washington": 13.36533
  },
  "tags": {
   "briefs:rewrite": 3.553722,
@@ -11,6 +12,14 @@
   "briefs:retry-block": 0.001407,
   "briefs:retry-diction": 0.009508
  },
- "runs": {},
- "updated": "2026-12-01T12:22:49.353222+00:00"
+ "runs": {
+  "washington": [
+   {
+    "ts": "2026-12-01T12:49:01.964474+00:00",
+    "usd": 13.3653,
+    "tier": "full"
+   }
+  ]
+ },
+ "updated": "2026-12-01T12:49:01.964482+00:00"
 }
