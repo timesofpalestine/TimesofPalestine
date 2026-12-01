@@ -15,15 +15,15 @@
    "verified": true
   },
   {
-   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settler-attacks-west-bank-churches-spark-outcry",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
-  },
-  {
    "article": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
    "name": "Mondoweiss",
    "url": "https://mondoweiss.net/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settler-attacks-west-bank-churches-spark-outcry",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
    "verified": true
   }
  ],
@@ -43,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "896f04f768",
- "score": 76.37,
+ "score": 76.15,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
