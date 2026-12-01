@@ -1,0 +1,33 @@
+{
+ "brief": "Israel killed several senior Gaza officials in military operations, Al Jazeera English reported. The strikes targeted government figures as the enclave faces ongoing Israeli bombardment and ground operations following October 7th attacks.\n\nSettler violence in the occupied West Bank has intensified, creating tensions within Israeli security forces over enforcement and restraint. The rising incidents have exposed disagreements between military command and settlers operating in Palestinian territories.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-01T10:55:08+00:00",
+ "dek": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "3746fd3293",
+ "score": 63.52,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli strikes kill Gaza officials as settler violence strains military"
+}
