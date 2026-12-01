@@ -1,0 +1,39 @@
+{
+ "brief": "Israel is seeking the death penalty for Qadri Samara, a Palestinian accused of killing an Israeli settler, according to Al Jazeera English. Samara is the first Palestinian to face capital punishment under a law newly applied in such cases.\n\nThe move marks an escalation in Israel's legal response to Palestinian attacks against Israeli civilians. Capital punishment remains a rare occurrence in Israeli courts.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-prosecutor-formally-seeks-first-death-penalty-against",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-01T02:09:22+00:00",
+ "dek": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-new-1796092370.png?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "ad57e0d0b5",
+ "score": 93.45,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israel seeks death penalty for Palestinian in settler killing"
+}
