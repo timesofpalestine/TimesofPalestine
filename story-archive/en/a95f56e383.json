@@ -1,0 +1,45 @@
+{
+ "brief": "A Washington-based advocacy group has submitted evidence to the International Criminal Court accusing former president Donald Trump and Secretary of State Marco Rubio of aiding war crimes in Gaza and obstructing justice, Al Jazeera English reported. The referral alleges US actions facilitated alleged Israeli violations during the conflict.\n\nThe group contends that Trump and Rubio sought to subvert ICC accountability mechanisms through political pressure and sanctions against the court, according to the submission. The allegations center on US military and financial support for Israel's military operations in Gaza.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  },
+  {
+   "article": "https://dawnmena.org/icc-prosecute-trump-and-rubio-for-aiding-israels-crimes-and-attacking-the-court",
+   "name": "DAWN",
+   "url": "https://dawnmena.org/",
+   "verified": true
+  },
+  {
+   "article": "https://zeteo.com/p/breaking-icc-asked-to-investigate-trump-rubio",
+   "name": "Zeteo",
+   "url": "https://zeteo.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-01T21:13:49+00:00",
+ "dek": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "a95f56e383",
+ "score": 49.7,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "US advocacy group refers Trump and Rubio to ICC over Gaza"
+}
