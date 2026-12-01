@@ -12,6 +12,18 @@
    "article": "https://english.pnn.ps/news/48410",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-set-fire-church-palestinian-christian-village",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.maannews.net/news/2173140.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
    "verified": false
   }
  ],
@@ -31,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "ef6fe00018",
- "score": 92.83,
+ "score": 92.52,
  "source": "Shehab Wire (EN)",
  "source_id": "shehab-en",
  "source_url": "https://shehabnews.com/",
