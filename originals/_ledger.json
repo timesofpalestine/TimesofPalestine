@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
  "desks": {
-  "briefs": 5.413697,
+  "briefs": 5.646856,
   "investigations": 2.237567
  },
  "tags": {
-  "briefs:rewrite": 2.669582,
-  "briefs:retry-short": 2.709731,
-  "briefs:judge": 0.028219,
+  "briefs:rewrite": 2.786983,
+  "briefs:retry-short": 2.824532,
+  "briefs:judge": 0.029178,
   "briefs:retry-block": 0.001407,
   "briefs:retry-diction": 0.004761
  },
  "runs": {},
- "updated": "2026-12-01T09:25:21.183841+00:00"
+ "updated": "2026-12-01T09:40:59.203244+00:00"
 }
