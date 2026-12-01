@@ -1,0 +1,45 @@
+{
+ "brief": "Israeli settlers from a group known as \"Hilltop Youth\" set fire to a Palestinian church, according to Al Jazeera English. The attack destroyed property at the religious site and marked another instance of settler violence against Palestinian communities.\n\nThe church's pastor spoke to the news outlet following the incident, stating his intention to rebuild. He rejected the attack's aim to drive Palestinians away from the area.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://english.pnn.ps/news/48410",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
+   "name": "Mondoweiss",
+   "url": "https://mondoweiss.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-01T18:16:19+00:00",
+ "dek": "Israeli settler group ‘Hilltop Youth’ set fire to a Palestinian church. The pastor spoke to Al Jazeera about the attack.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796148953.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "b878511878",
+ "score": 79.1,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli settlers torch Palestinian church, pastor vows to rebuild"
+}
