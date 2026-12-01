@@ -1,0 +1,51 @@
+{
+ "brief": "US Ambassador to Israel condemned attacks on churches in the Palestinian villages of Taybeh and Aboud near Ramallah, according to Al Jazeera English. The incidents represent an escalation in settler violence targeting Christian communities in the occupied West Bank.\n\nThe ambassador issued the statement following the attacks on the religious sites. The villages lie north of Ramallah in an area that has experienced repeated settler incursions.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://shehabnews.net/ar/post?id=171280&slug=%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B7%D8%A7%D9%86-%D8%AA%D9%88%D8%AB%D9%8A%D9%82-18-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D9%8B-%D8%B9%D9%84%D9%89-%D9%83%D9%86%D8%A7%D8%A6%D8%B3-%D9%88%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B6%D9%81%D8%A9",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/opinion-vietnam-south-africa-palestine-what-does-it-take-defeat",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  },
+  {
+   "article": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank",
+   "name": "Mondoweiss",
+   "url": "https://mondoweiss.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-01T09:43:10+00:00",
+ "dek": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "896f04f768",
+ "score": 79.0,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli settlers attack churches in Palestinian West Bank villages"
+}
