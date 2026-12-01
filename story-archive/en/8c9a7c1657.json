@@ -6,13 +6,7 @@
    "article": "https://english.pnn.ps/news/48410",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/israeli-settlers-set-fire-church-palestinian-christian-village",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-settlers-set-fire-church-occupied-west-banks-last-entirely",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "8c9a7c1657",
- "score": 75.85,
+ "score": 75.52,
  "source": "Palestine News Network",
  "source_id": "pnn",
  "source_url": "https://english.pnn.ps/",
