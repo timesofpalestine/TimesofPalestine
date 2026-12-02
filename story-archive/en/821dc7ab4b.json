@@ -6,7 +6,13 @@
    "article": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://shehabnews.net/ar/post?id=171490&slug=%D8%A8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83-%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%D8%A9",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": true
   },
   {
    "article": "https://pchrgaza.org/attacks-by-israeli-settlers-on-three-churches-in-the-west-bank-reflect-a-broader-policy-of-intimidation-and-efforts-to-undermine-the-palestinian-presence",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "821dc7ab4b",
- "score": 78.61,
+ "score": 78.23,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
