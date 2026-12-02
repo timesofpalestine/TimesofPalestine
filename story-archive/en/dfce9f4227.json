@@ -1,0 +1,39 @@
+{
+ "brief": "Israeli forces launched an operation targeting six illegal settlements in the West Bank, Al Jazeera English reported. The military action targeted what officials described as \"flashpoints of violence,\" following attacks by Israeli settlers on churches the previous day.\n\nThe raids came amid escalating tensions between settlers and Palestinian communities in occupied territories. The timing coincided with a surge in settler violence, though details on the operation's scope and any detentions remained unclear.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-02T06:28:31+00:00",
+ "dek": "The operation targeting 'flashpoints of violence' comes a day after Israelis from illegal settlements attacked churches.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T091145Z_1288687140_RC2TYOAS7X2E_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1796190827.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "dfce9f4227",
+ "score": 79.63,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Israeli forces raid six illegal West Bank settlements after settler attacks"
+}
