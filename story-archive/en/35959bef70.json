@@ -7,6 +7,12 @@
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
    "verified": false
+  },
+  {
+   "article": "https://english.pnn.ps/news/48410",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T08:33:54+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "35959bef70",
- "score": 77.86,
+ "score": 77.58,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
