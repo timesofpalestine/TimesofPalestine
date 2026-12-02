@@ -1,14 +1,14 @@
 {
  "month": "2026-12",
  "desks": {
-  "briefs": 26.648431,
+  "briefs": 26.860608,
   "investigations": 2.237567,
   "washington": 13.36533
  },
  "tags": {
-  "briefs:rewrite": 13.27698,
-  "briefs:retry-short": 13.129575,
-  "briefs:judge": 0.194988,
+  "briefs:rewrite": 13.390534,
+  "briefs:retry-short": 13.223229,
+  "briefs:judge": 0.199957,
   "briefs:retry-block": 0.001407,
   "briefs:retry-diction": 0.045465
  },
@@ -21,5 +21,5 @@
    }
   ]
  },
- "updated": "2026-12-02T21:23:04.398664+00:00"
+ "updated": "2026-12-02T21:40:50.450496+00:00"
 }
