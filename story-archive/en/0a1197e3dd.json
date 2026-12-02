@@ -1,0 +1,39 @@
+{
+ "brief": "King Charles met with Arab Christians in London and spoke against Israeli settler violence targeting churches in Palestinian territories, Al Jazeera English reported. The gathering brought together religious leaders who pressed for international support for persecuted Christian communities in the region.\n\nChristian groups have faced security threats and property damage linked to settler activity. Arab Christian representatives used the occasion to appeal for stronger diplomatic backing from Western nations.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://pchrgaza.org/attacks-by-israeli-settlers-on-three-churches-in-the-west-bank-reflect-a-broader-policy-of-intimidation-and-efforts-to-undermine-the-palestinian-presence",
+   "name": "Palestinian Centre for Human Rights",
+   "url": "https://pchrgaza.org/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-02T19:03:13+00:00",
+ "dek": "The British monarch meets with Arab Christians who call on countries to support their persecuted coreligionists.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1058f00adf-1796233456.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "0a1197e3dd",
+ "score": 77.52,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "King Charles condemns Israeli settler attacks on Arab Christian churches"
+}
