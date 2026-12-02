@@ -7,6 +7,12 @@
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
    "verified": false
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/eisenkots-path-ousting-netanyahu-narrows-coalition-ally-sets-new-demand",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": false
   }
  ],
  "date": "2026-12-02T16:37:10+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "da41ae676e",
- "score": 46.47,
+ "score": 46.15,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
