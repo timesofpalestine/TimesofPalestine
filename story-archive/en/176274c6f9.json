@@ -13,10 +13,16 @@
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
    "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/heavy-rain-floods-tents-hospitals-war-battered-gaza",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T07:42:12+00:00",
- "dek": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+ "dek": "A winter storm deepens Gaza's crisis, leaving displaced families struggling amid the relentless impact of the war.",
  "dup_of": null,
  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T113806Z_298291454_RC2LZOA7ZIRY_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796213542.jpg?resize=1920%2C1440",
  "lang": "en",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "176274c6f9",
- "score": 60.09,
+ "score": 59.71,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
