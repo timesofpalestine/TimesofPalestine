@@ -1,0 +1,33 @@
+{
+ "brief": "A bishop in Jerusalem is warning that Israeli settlers are threatening \"religious war\" against Christians, Al Jazeera English reported. The statement follows a series of attacks on churches, raising concerns about escalating tensions between settlers and Christian communities in the city.\n\nChurch leaders have expressed fear that the incidents could spark broader religious conflict in Jerusalem. The attacks have prompted warnings from religious officials about the safety of Christian communities and places of worship.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-02T08:33:54+00:00",
+ "dek": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796200421.jpg?resize=1918%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "35959bef70",
+ "score": 79.59,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Jerusalem bishop warns of religious war after settler attacks on churches"
+}
