@@ -9,6 +9,12 @@
    "verified": true
   },
   {
+   "article": "https://english.pnn.ps/news/48410",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
    "article": "https://www.al-monitor.com/originals/2026/12/pope-leo-decries-racist-attacks-palestinian-churches",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "d3c7b6b2ff",
- "score": 77.17,
+ "score": 76.91,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
