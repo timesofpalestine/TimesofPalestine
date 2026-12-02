@@ -9,10 +9,22 @@
    "verified": false
   },
   {
-   "article": "https://shehabnews.net/ar/post?id=171459&slug=%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%86%D8%A7%D8%B2%D8%AD%D9%88-%D8%BA%D8%B2%D8%A9-%D8%A8%D9%8A%D9%86-%D8%AE%D8%B7%D8%B1-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D8%AF-%D8%B5%D8%AD%D8%AA%D9%87%D9%85",
-   "name": "Shehab Wire (EN)",
-   "url": "https://shehabnews.com/",
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
    "verified": false
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/heavy-rain-floods-tents-hospitals-war-battered-gaza",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T11:23:33+00:00",
@@ -31,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "9e823c85cc",
- "score": 47.82,
+ "score": 47.55,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",
