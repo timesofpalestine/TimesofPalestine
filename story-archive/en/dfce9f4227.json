@@ -9,6 +9,12 @@
    "verified": true
   },
   {
+   "article": "https://www.al-monitor.com/originals/2026/12/vatican-condemns-israeli-settler-attacks-west-bank-churches",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
    "article": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler",
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
@@ -16,7 +22,7 @@
   }
  ],
  "date": "2026-12-02T06:28:31+00:00",
- "dek": "The operation targeting 'flashpoints of violence' comes a day after Israelis from illegal settlements attacked churches.",
+ "dek": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
  "dup_of": null,
  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T091145Z_1288687140_RC2TYOAS7X2E_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1796190827.jpg?resize=1920%2C1440",
  "lang": "en",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "dfce9f4227",
- "score": 79.36,
+ "score": 79.17,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",

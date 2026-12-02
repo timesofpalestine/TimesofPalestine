@@ -6,13 +6,7 @@
    "article": "https://english.pnn.ps/news/48410",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/vatican-condemns-israeli-settler-attacks-west-bank-churches",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-01T05:38:00+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "8c9a7c1657",
- "score": 62.11,
+ "score": 61.92,
  "source": "Palestine News Network",
  "source_id": "pnn",
  "source_url": "https://english.pnn.ps/",
