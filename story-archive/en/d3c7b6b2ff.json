@@ -13,6 +13,12 @@
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
    "verified": true
+  },
+  {
+   "article": "https://pchrgaza.org/attacks-by-israeli-settlers-on-three-churches-in-the-west-bank-reflect-a-broader-policy-of-intimidation-and-efforts-to-undermine-the-palestinian-presence",
+   "name": "Palestinian Centre for Human Rights",
+   "url": "https://pchrgaza.org/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T11:56:59+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "d3c7b6b2ff",
- "score": 75.69,
+ "score": 75.45,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
