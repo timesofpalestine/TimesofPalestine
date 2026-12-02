@@ -19,12 +19,18 @@
    "name": "Drop Site News",
    "url": "https://www.dropsitenews.com/",
    "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T11:23:33+00:00",
  "dek": "",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-gaza-b.svg",
+ "image": "/media/times-of-palestine-cover-gaza.svg",
  "lang": "en",
  "link": "https://www.maannews.net/news/2173211.html",
  "max_age_hours": 72,
@@ -37,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "9e823c85cc",
- "score": 44.51,
+ "score": 44.23,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",
