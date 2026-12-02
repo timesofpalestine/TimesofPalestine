@@ -1,0 +1,39 @@
+{
+ "brief": "Pope Leo condemned attacks by settlers on Palestinian churches as \"racist,\" according to Al Jazeera English. The Roman Catholic church leader said Palestinians deserve the right to live in peace with dignity in their own land.\n\nThe statement comes amid ongoing tensions between Palestinian communities and Israeli settlers in the occupied West Bank, where churches serve as important religious and cultural institutions for the Christian Palestinian minority.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/pope-leo-decries-racist-attacks-palestinian-churches",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-02T11:56:59+00:00",
+ "dek": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1002a9d8ac-1796211369.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "d3c7b6b2ff",
+ "score": 77.49,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Pope condemns settler attacks on Palestinian churches as racist"
+}
