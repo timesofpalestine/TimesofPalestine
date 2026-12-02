@@ -1,0 +1,33 @@
+{
+ "brief": "The BBC board announced an independent review of its coverage of the Israel-Palestine conflict, the Guardian reported. The move aims to address persistent claims of bias regarding reporting on Gaza, the West Bank, and southern Lebanon. The board pledged the review would be \"independent, impartial, transparent, thorough and balanced.\"\n\nThe broadcaster's decision follows mounting criticism over its Middle East coverage. The review is intended to examine how the BBC has reported on the conflict and demonstrate commitment to editorial standards.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-02T18:06:56+00:00",
+ "dek": "Broadcaster’s board seeks to address ongoing claims of bias over coverage of Gaza, West Bank and southern Lebanon The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the…",
+ "dup_of": null,
+ "image": "https://i.guim.co.uk/img/media/2717d6267fa8ba6a91a4359a94135b9dfecdeb0f/607_0_4464_3570/master/4464.jpg?width=140&quality=85&auto=format&fit=max&s=d20430fa3e5a84f9024884da7b5d236c",
+ "lang": "en",
+ "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "The Guardian",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "f2f3cbd8a6",
+ "score": 49.97,
+ "source": "The Guardian",
+ "source_id": "guardian",
+ "source_url": "https://www.theguardian.com/",
+ "title": "BBC launches independent review of Israel-Palestine coverage"
+}
