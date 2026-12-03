@@ -1,0 +1,45 @@
+{
+ "brief": "A five-year-old boy drowned in Gaza as severe winter storms intensified flooding across the territory, Al Jazeera English reported. Thousands of tents housing displaced families were inundated, forcing residents to abandon their shelters amid continued harsh weather conditions.\n\nThe flooding compounds an already dire humanitarian crisis in Gaza, where displacement camps have become increasingly vulnerable to environmental hazards. The storm-driven deterioration of living conditions adds pressure on an already strained aid system struggling to serve the territory's population.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  },
+  {
+   "article": "https://english.pnn.ps/news/48411",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T09:21:16+00:00",
+ "dek": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26336530761134-1796270427.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "d859c661d6",
+ "score": 63.46,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Five-year-old drowns in Gaza flooding as winter storms worsen"
+}
