@@ -1,0 +1,33 @@
+{
+ "brief": "ما يزيد على مليون شخص في قطاع غزة يواجهون أزمة حادة في إيجاد مأوى آمن للبيت، وسط تدهور الوضع الإنساني في المنطقة. يعكس السؤال المتكرر \"أين نبيت الليلة؟\" معاناة يومية يعيشها النازحون وسط نقص حاد في الخيام والمساكن المؤقتة.\n\nتفاقمت أزمة المأوى بسبب الدمار الواسع الذي لحق بالمباني السكنية، مما أجبر عائلات بأكملها على العيش في الشارع أو التجمعات المكتظة، الأمر الذي زاد من فرص انتشار الأمراض والأوبئة بين السكان.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://palinfo.com/news/2026/12/03/1125489",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T08:24:16+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-gaza-ar.svg",
+ "lang": "ar",
+ "link": "https://palinfo.com/news/2026/12/03/1125489",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "e011316cf6",
+ "score": 49.68,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "مليون نازح بغزة بلا مأوى ليلي"
+}

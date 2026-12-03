@@ -1,0 +1,33 @@
+{
+ "brief": "Israeli occupation forces opened fire on a residential house in Qatna and demanded that its occupants surrender themselves, the Ma'an news agency reported. Details of casualties or injuries were not immediately available.\n\nThe incident marks a continuing pattern of military operations in Palestinian communities. No further information on the circumstances surrounding the shooting or the identities of those inside the house was provided.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173260.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T08:39:18+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173260.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "b95254f243",
+ "score": 49.86,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Israeli forces fire on Qatna home, demand residents surrender"
+}
