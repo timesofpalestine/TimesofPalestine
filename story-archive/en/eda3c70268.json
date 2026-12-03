@@ -13,6 +13,12 @@
    "name": "DAWN",
    "url": "https://dawnmena.org/",
    "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/motor-racing-hamilton-says-money-all-wrong-places-children-starve",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T14:56:18+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "eda3c70268",
- "score": 47.76,
+ "score": 47.52,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
