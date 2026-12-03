@@ -1,0 +1,33 @@
+{
+ "brief": "A U.S. court has approved the execution of a Palestinian man convicted of killing 13 people, according to Ma'an Wire. The ruling clears a final legal hurdle for carrying out the death sentence, though details regarding the defendant's identity, the circumstances of the killings, and the timing of the execution were not immediately available.\n\nThe case involves capital murder charges in the United States. Palestinian defendants facing death penalty cases in U.S. courts remain relatively uncommon in the American criminal justice system.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173254.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T09:31:28+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173254.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "86adca79bc",
+ "score": 61.96,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "U.S. court approves execution of Palestinian convicted of killing 13"
+}
