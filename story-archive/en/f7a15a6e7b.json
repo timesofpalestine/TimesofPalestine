@@ -1,23 +1,23 @@
 {
  "brief": "Naftali Bennett has rejected a potential government led by Gadi Eisenkot that would rely on support from Arab-led parties, according to Al Jazeera English. The move complicates Eisenkot's efforts to form an alternative administration to unseat Benjamin Netanyahu. Bennett's refusal narrows the coalition options available to those seeking to remove the current prime minister from power.\n\nEisenkot, a former military chief of staff, has been exploring pathways to challenge Netanyahu's continued hold on office. The inclusion of Arab-led parties in any governing coalition has emerged as a sticking point among right-wing and centrist figures opposed to Netanyahu, with some refusing to serve alongside Arab lawmakers.",
- "cat": "pal48",
+ "cat": "politics",
  "corroborating_sources": [
   {
    "article": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": false
-  },
-  {
-   "article": "https://www.theguardian.com/commentisfree/2026/dec/02/gadi-eisenkot-historic-choice-israel-arab-parties-government",
-   "name": "The Guardian",
-   "url": "https://www.theguardian.com/",
-   "verified": false
+   "verified": true
   },
   {
    "article": "https://www.al-monitor.com/originals/2026/12/eisenkots-path-ousting-netanyahu-narrows-coalition-ally-sets-new-demand",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/commentisfree/2026/dec/02/gadi-eisenkot-historic-choice-israel-arab-parties-government",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
    "verified": false
   }
  ],
@@ -37,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "f7a15a6e7b",
- "score": 47.08,
+ "score": 46.88,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
