@@ -1,0 +1,39 @@
+{
+ "brief": "Heavy rain accompanied by thunderstorms and strong winds struck multiple areas of the Gaza Strip on Wednesday evening, the Palestine News Network reported. The weather inundated tents housing displaced families, leaving hundreds without shelter as conditions deteriorated across the territory.\n\nThe downpour compounded the hardship facing hundreds of thousands of Palestinians already displaced and living in temporary camps throughout Gaza.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://english.pnn.ps/news/48411",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T08:51:00+00:00",
+ "dek": "GAZA, /PNN/ Heavy rain accompanied by thunderstorms and strong winds hit various parts of the Gaza Strip again on Wednesday evening, worsening the suffering of hundreds of thousands of displaced Palestinians.",
+ "dup_of": null,
+ "image": "https://media.pnn.ps/english/storage/images/news/2026/1796288044-1498397911.jpeg",
+ "lang": "en",
+ "link": "https://english.pnn.ps/news/48411",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Palestine News Network",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://english.pnn.ps/news/48411"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "a7f8e24a07",
+ "score": 63.34,
+ "source": "Palestine News Network",
+ "source_id": "pnn",
+ "source_url": "https://english.pnn.ps/",
+ "title": "Rain floods displaced Palestinians' tents across Gaza Strip"
+}
