@@ -7,6 +7,18 @@
    "name": "Shehab Wire (EN)",
    "url": "https://shehabnews.com/",
    "verified": false
+  },
+  {
+   "article": "https://t.me/maannews/38213",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": false
   }
  ],
  "date": "2026-12-03T06:33:48+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "0ff53957ef",
- "score": 48.89,
+ "score": 48.63,
  "source": "Shehab Wire (EN)",
  "source_id": "shehab-en",
  "source_url": "https://shehabnews.com/",
