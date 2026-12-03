@@ -27,6 +27,12 @@
    "verified": true
   },
   {
+   "article": "https://www.pbc.ps/65-123-2",
+   "name": "تلفزيون فلسطين",
+   "url": "https://www.pbc.ps/",
+   "verified": true
+  },
+  {
    "article": "https://www.maannews.net/news/2173251.html",
    "name": "وكالة معا (حصري)",
    "url": "https://www.maannews.net/",
@@ -49,7 +55,7 @@
  "modified": null,
  "original": false,
  "pid": "4542110fd6",
- "score": 63.74,
+ "score": 63.53,
  "source": "وكالة شهاب (حصري)",
  "source_id": "shehab",
  "source_url": "https://shehabnews.com/",

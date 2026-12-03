@@ -1,0 +1,33 @@
+{
+ "brief": "أفادت وكالة معا بأن 43 ألف إصابة في قطاع غزة مهددة بتطور إعاقات دائمة، في إشارة إلى تفاقم الأزمة الصحية الناجمة عن الصراع المستمر. تعكس هذه الأرقام حجم الضرر الصحي الذي لحق بآلاف الأشخاص الذين قد يفقدون القدرات الحركية أو البدنية بشكل دائم.\n\nفي الضفة الغربية، يبلغ عدد الطلاب من ذوي الإعاقة 12 ألف طالب، ما يعكس احتياجات تعليمية خاصة في ظل الظروف الراهنة. تسلط هذه الأرقام الضوء على أزمة إنسانية متنامية تؤثر على فئات ضعيفة من السكان في الأراضي الفلسطينية.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173262.html",
+   "name": "وكالة معا (حصري)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T09:00:57+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-gaza-ar.svg",
+ "lang": "ar",
+ "link": "https://www.maannews.net/news/2173262.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "921d75ff03",
+ "score": 63.89,
+ "source": "وكالة معا (حصري)",
+ "source_id": "maan",
+ "source_url": "https://www.maannews.net/",
+ "title": "43 ألف إصابة مهددة بالإعاقة الدائمة في غزة"
+}

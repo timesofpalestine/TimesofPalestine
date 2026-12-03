@@ -1,0 +1,45 @@
+{
+ "brief": "A weather depression swept across Gaza, submerging approximately five thousand tents and killing two children, the Ma'an news agency reported. Heavy rainfall accompanied the low-pressure system, which devastated shelters housing displaced Palestinians across the territory.\n\nThousands of families now face exposure to disease and further harm as flooding compromises already inadequate living conditions in the makeshift encampments where many displaced Palestinians remain sheltered.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173251.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": true
+  },
+  {
+   "article": "https://english.pnn.ps/news/48411",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T08:24:11+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-gaza-b.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173251.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "7cc3505ff3",
+ "score": 49.48,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Storm floods five thousand tents in Gaza, kills two children"
+}
