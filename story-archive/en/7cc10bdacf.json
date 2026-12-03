@@ -1,0 +1,45 @@
+{
+ "brief": "A five-year-old boy drowned in Gaza after heavy rains flooded the territory, Al Jazeera English reported. The downpour has submerged homes and streets across Gaza, forcing Palestinians from their residences.\n\nDisplaced residents face severe hardship as floodwaters persist. The weather has compounded existing humanitarian challenges in the territory, where infrastructure damage from flooding leaves families without shelter and basic services.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://english.pnn.ps/news/48411",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
+   "name": "Drop Site News",
+   "url": "https://www.dropsitenews.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T16:18:50+00:00",
+ "dek": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796314723.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "7cc10bdacf",
+ "score": 46.67,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Heavy rains drown Gaza child amid flooding crisis"
+}
