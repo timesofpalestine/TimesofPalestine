@@ -18,13 +18,7 @@
    "article": "https://english.pnn.ps/news/48411",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
@@ -49,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "d859c661d6",
- "score": 61.66,
+ "score": 61.43,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
