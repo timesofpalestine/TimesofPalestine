@@ -15,6 +15,12 @@
    "verified": true
   },
   {
+   "article": "https://shehabnews.net/ar/post?id=171632&slug=%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%88%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D9%83%D8%B1%D9%81%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D9%85%D9%88%D8%A7%D8%AF-%D8%A8%D9%86%D8%A7%D8%A1",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": false
+  },
+  {
    "article": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
    "name": "Drop Site News",
    "url": "https://www.dropsitenews.com/",
@@ -37,7 +43,7 @@
  "modified": null,
  "original": false,
  "pid": "d859c661d6",
- "score": 60.36,
+ "score": 60.04,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
