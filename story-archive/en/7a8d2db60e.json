@@ -1,0 +1,39 @@
+{
+ "brief": "The BBC has launched an independent review of its reporting on Israel and Palestine, according to Al Jazeera English. A five-member panel will spend a year assessing the broadcaster's coverage for accuracy, fairness, and context.\n\nThe review aims to examine how the BBC has covered the conflict and determine whether its journalism meets editorial standards across multiple platforms and programs.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T02:41:59+00:00",
+ "dek": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D98T37B__v3__HighRes__TopshotPalestinianIsraelGazaConflict-1796218543.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "7a8d2db60e",
+ "score": 49.55,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "BBC appoints panel to review Israel-Palestine coverage"
+}
