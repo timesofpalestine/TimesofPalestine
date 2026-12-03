@@ -1,0 +1,33 @@
+{
+ "brief": "Israel has approved a pilot program allowing a foreign military force to enter Gaza, according to the Quincy Institute. The decision follows the conflict with Hamas and represents a new phase in the enclave's security arrangements.\n\nDetails of the foreign force's composition, mandate, and operational scope were not immediately specified. The approval signals potential changes to Gaza's governance and security structure as discussions continue over the territory's post-conflict administration.",
+ "cat": "research",
+ "corroborating_sources": [
+  {
+   "article": "https://quincyinst-2.s3.amazonaws.com/wp-content/uploads/2026/12/02092251/Khaled-BBC-clip-113026.mp4",
+   "name": "Quincy Institute",
+   "url": "https://quincyinst.org/",
+   "verified": false
+  }
+ ],
+ "date": "2026-11-30T23:17:00+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-research.svg",
+ "lang": "en",
+ "link": "https://quincyinst-2.s3.amazonaws.com/wp-content/uploads/2026/12/02092251/Khaled-BBC-clip-113026.mp4",
+ "max_age_hours": 1080,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "4ecfd02d47",
+ "score": 69.01,
+ "source": "Quincy Institute",
+ "source_id": "quincy",
+ "source_url": "https://quincyinst.org/",
+ "title": "Israel approves pilot entry of foreign force in Gaza"
+}
