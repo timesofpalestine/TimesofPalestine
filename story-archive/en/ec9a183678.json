@@ -1,0 +1,39 @@
+{
+ "brief": "UNRWA's acting commissioner-general Christian Saunders said the agency terminated 70 workers in Gaza based on credible information that Israeli forces would target them, Al Jazeera English reported. Saunders did not specify the nature of the threat or provide additional details about which workers faced dismissal.\n\nThe layoffs reflect mounting tensions between the UN relief agency and Israel, which has accused UNRWA staff of involvement in militant activities. The dismissals come as UNRWA faces scrutiny over its operations in Gaza during the ongoing conflict.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T12:47:07+00:00",
+ "dek": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b114b15-1796295445.jpg?resize=1200%2C675",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "ec9a183678",
+ "score": 79.56,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "UNRWA fires 70 Gaza workers over Israeli attack risk"
+}
