@@ -1,0 +1,45 @@
+{
+ "brief": "Marine Le Pen, the far-right National Rally candidate, vowed to revoke France's recognition of a Palestinian state if she wins France's 2027 presidential election, according to Al Jazeera English. Polls currently position Le Pen as the frontrunner in the race.\n\nThe move would represent a sharp reversal of France's diplomatic stance toward Palestinian statehood, a position France has maintained alongside other European nations.",
+ "cat": "politics",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/le-pen-says-would-revoke-french-recognition-palestinian-state-if-elected",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/far-right-french-presidential-candidate-le-pen-revoke-recognition-palestine-if-elected",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-03T17:33:05+00:00",
+ "dek": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "f3f2678afd",
+ "score": 49.57,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Le Pen pledges to revoke France's Palestinian state recognition if elected"
+}
