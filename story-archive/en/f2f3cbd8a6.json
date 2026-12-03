@@ -6,13 +6,7 @@
    "article": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/bbc-announces-independent-thematic-review-its-palestine-and-israel",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-02T18:06:56+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "f2f3cbd8a6",
- "score": 31.89,
+ "score": 31.58,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
