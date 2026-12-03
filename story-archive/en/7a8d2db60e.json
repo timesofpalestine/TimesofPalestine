@@ -13,6 +13,12 @@
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
    "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/bbc-announces-independent-thematic-review-its-palestine-and-israel",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T02:41:59+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "7a8d2db60e",
- "score": 47.49,
+ "score": 47.31,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
