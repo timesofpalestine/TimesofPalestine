@@ -6,7 +6,19 @@
    "article": "https://pchrgaza.org/attacks-by-israeli-settlers-on-three-churches-in-the-west-bank-reflect-a-broader-policy-of-intimidation-and-efforts-to-undermine-the-palestinian-presence",
    "name": "Palestinian Centre for Human Rights",
    "url": "https://pchrgaza.org/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "http://www.democracynow.org/2026/12/4/west_bank_churches",
+   "name": "Democracy Now!",
+   "url": "https://www.democracynow.org/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/happy-hannukah-revenge-israeli-settlers-vandalise-palestinian-homes-occupied-west-bank",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-02T18:15:45+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "b44dac83ef",
- "score": 98.91,
+ "score": 98.87,
  "source": "Palestinian Centre for Human Rights",
  "source_id": "pchr",
  "source_url": "https://pchrgaza.org/",
