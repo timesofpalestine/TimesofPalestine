@@ -1,0 +1,33 @@
+{
+ "brief": "حذّرت وكالة معاً من أزمة طبية حادة في قطاع غزة، إذ يواجه 6,675 مريض سكري مضاعفات صحية خطيرة بسبب النقص الحاد في أقلام الأنسولين. التحذير يعكس تدهور الأوضاع الإنسانية والخدمات الطبية في القطاع.\n\nيعتمد المرضى على الأنسولين في السيطرة على حالتهم الصحية، والنقص في الأقلام الطبية قد يؤدي إلى مضاعفات حادة ومهددة للحياة، فيما يبقى الحصول على العلاج الضروري معطلاً في الظروف الراهنة.",
+ "cat": "health",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173308.html",
+   "name": "وكالة معا (حصري)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-04T07:34:18+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-health-ar.svg",
+ "lang": "ar",
+ "link": "https://www.maannews.net/news/2173308.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "390b5e9a0c",
+ "score": 49.09,
+ "source": "وكالة معا (حصري)",
+ "source_id": "maan",
+ "source_url": "https://www.maannews.net/",
+ "title": "نقص أقلام الأنسولين يهدد 6,675 مريض سكري بغزة"
+}
