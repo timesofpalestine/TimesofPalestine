@@ -7,6 +7,12 @@
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
    "verified": false
+  },
+  {
+   "article": "https://t.me/eyesonpal/53980",
+   "name": "Eye on Palestine",
+   "url": "https://t.me/eyesonpal",
+   "verified": false
   }
  ],
  "date": "2026-12-03T08:51:00+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "a7f8e24a07",
- "score": 44.3,
+ "score": 44.09,
  "source": "Palestine News Network",
  "source_id": "pnn",
  "source_url": "https://english.pnn.ps/",
