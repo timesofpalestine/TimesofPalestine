@@ -13,6 +13,12 @@
    "name": "Drop Site News",
    "url": "https://www.dropsitenews.com/",
    "verified": true
+  },
+  {
+   "article": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "name": "UN News",
+   "url": "https://news.un.org/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T16:33:16+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "2b56323ebe",
- "score": 56.57,
+ "score": 56.2,
  "source": "Middle East Eye",
  "source_id": "mee",
  "source_url": "https://www.middleeasteye.net/",
