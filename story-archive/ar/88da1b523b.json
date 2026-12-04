@@ -13,6 +13,12 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
+  },
+  {
+   "article": "https://www.maannews.net/news/2173308.html",
+   "name": "وكالة معا (حصري)",
+   "url": "https://www.maannews.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T19:47:15+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "88da1b523b",
- "score": 42.04,
+ "score": 41.76,
  "source": "وكالة شهاب (حصري)",
  "source_id": "shehab",
  "source_url": "https://shehabnews.com/",

@@ -31,6 +31,12 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
+  },
+  {
+   "article": "https://www.pbc.ps/65-123-2",
+   "name": "تلفزيون فلسطين",
+   "url": "https://www.pbc.ps/",
+   "verified": true
   }
  ],
  "date": "2026-12-04T04:59:00+00:00",
@@ -49,7 +55,7 @@
  "modified": null,
  "original": false,
  "pid": "28bbe4a263",
- "score": 48.43,
+ "score": 48.14,
  "source": "شبكة قدس · تيليغرام",
  "source_id": "tg-qudsn",
  "source_url": "https://t.me/QudsN",
