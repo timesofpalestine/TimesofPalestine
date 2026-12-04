@@ -6,7 +6,13 @@
    "article": "https://www.al-monitor.com/originals/2026/12/le-pen-says-would-revoke-french-recognition-palestinian-state-if-elected",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/far-right-french-presidential-candidate-le-pen-revoke-recognition",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T14:30:46+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "e1271b05b9",
- "score": 47.81,
+ "score": 43.18,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",

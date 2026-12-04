@@ -6,7 +6,13 @@
    "article": "https://www.middleeasteye.net/live-blog/live-blog-update/six-year-old-drowns-flooded-pool-gaza-hammered-storms",
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+   "name": "Drop Site News",
+   "url": "https://www.dropsitenews.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T16:33:16+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "2b56323ebe",
- "score": 58.95,
+ "score": 58.6,
  "source": "Middle East Eye",
  "source_id": "mee",
  "source_url": "https://www.middleeasteye.net/",
