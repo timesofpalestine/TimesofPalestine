@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Two halls in Britain and Gaza's fourth winter</title>
+  <desc id="desc">A bilingual ledger of the Palestinian Forum in Britain's 2026 Palestine Festival in Harrow and Glasgow, the winter relief campaign it raised money for, and the shelter figures OCHA recorded in Gaza in its situation report of 18 November 2026.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101114"/>
+      <stop offset="1" stop-color="#1c1d21"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a1f2d"/>
+      <stop offset=".55" stop-color="#286344"/>
+      <stop offset="1" stop-color="#c7a86b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".34"/>
+    </filter>
+    <style>
+      .sans{font-family:"Libre Franklin","Arial",sans-serif}
+      .serif{font-family:"Source Serif 4","Georgia",serif}
+      .arabic{font-family:"Cairo","Arial",sans-serif}
+      .ivory{fill:#f2eee8}
+      .muted{fill:#aaa9a5}
+      .gold{fill:#c7a86b}
+      .green{fill:#61aa80}
+      .red{fill:#dc6572}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" width="22" height="900" fill="url(#spine)"/>
+  <rect x="22" width="8" height="900" fill="#286344"/>
+
+  <text x="86" y="76" class="serif ivory" font-size="48" font-weight="800">Two halls in Britain, one winter in Gaza</text>
+  <text x="86" y="118" class="sans muted" font-size="21">What the Palestine Festival raised in November 2026, and what Gaza recorded</text>
+  <text x="1544" y="76" class="arabic ivory" font-size="34" font-weight="800" text-anchor="end">قاعتان في بريطانيا.. وشتاء واحد في غزة</text>
+  <text x="1544" y="114" class="arabic muted" font-size="19" text-anchor="end">ما جمعه مهرجان فلسطين في تشرين الثاني وما سجلته غزة</text>
+
+  <g filter="url(#shadow)">
+    <rect x="86" y="170" width="430" height="620" rx="16" fill="#1f2125" stroke="#3a3b41" stroke-width="2"/>
+    <text x="114" y="212" class="sans gold" font-size="16" font-weight="800" letter-spacing="1.1">THE TWO NIGHTS</text>
+    <text x="488" y="212" class="arabic gold" font-size="16" font-weight="800" text-anchor="end">الليلتان</text>
+
+    <text x="114" y="272" class="serif ivory" font-size="40" font-weight="800">28 Nov</text>
+    <text x="114" y="302" class="sans ivory" font-size="20">Byron Hall, Harrow, London</text>
+    <text x="114" y="330" class="sans muted" font-size="18">21st London edition</text>
+    <text x="114" y="358" class="sans green" font-size="18">more than 1,000 people</text>
+    <text x="488" y="386" class="arabic muted" font-size="17" text-anchor="end">لندن.. النسخة الحادية والعشرون</text>
+
+    <line x1="114" y1="412" x2="488" y2="412" stroke="#3a3b41" stroke-width="2"/>
+
+    <text x="114" y="466" class="serif ivory" font-size="40" font-weight="800">29 Nov</text>
+    <text x="114" y="496" class="sans ivory" font-size="20">Community Central Hall, Glasgow</text>
+    <text x="114" y="524" class="sans muted" font-size="18">3rd Scottish edition, 1st in Glasgow</text>
+    <text x="114" y="552" class="sans green" font-size="18">more than 500 people</text>
+    <text x="488" y="580" class="arabic muted" font-size="17" text-anchor="end">غلاسكو.. النسخة الاسكتلندية الثالثة</text>
+
+    <line x1="114" y1="606" x2="488" y2="606" stroke="#3a3b41" stroke-width="2"/>
+
+    <text x="114" y="650" class="sans muted" font-size="18">Earlier Scottish editions: Edinburgh</text>
+    <text x="114" y="678" class="sans muted" font-size="18">2025 Edinburgh night: about £10,000</text>
+    <text x="114" y="712" class="sans gold" font-size="18">Organiser: Palestinian Forum in Britain</text>
+    <text x="488" y="748" class="arabic muted" font-size="17" text-anchor="end">المنتدى الفلسطيني في بريطانيا</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="546" y="170" width="430" height="620" rx="16" fill="#1f2125" stroke="#286344" stroke-width="2"/>
+    <text x="574" y="212" class="sans green" font-size="16" font-weight="800" letter-spacing="1.1">WHAT THE CAMPAIGN REPORTS</text>
+    <text x="948" y="212" class="arabic green" font-size="16" font-weight="800" text-anchor="end">ما تعلنه الحملة</text>
+
+    <text x="574" y="276" class="serif ivory" font-size="44" font-weight="800">960</text>
+    <text x="574" y="306" class="sans muted" font-size="18">tents delivered in a fortnight</text>
+    <text x="948" y="334" class="arabic muted" font-size="17" text-anchor="end">خيمة خلال أسبوعين</text>
+
+    <text x="574" y="394" class="serif ivory" font-size="44" font-weight="800">1,040</text>
+    <text x="574" y="424" class="sans muted" font-size="18">more tents going out</text>
+    <text x="948" y="452" class="arabic muted" font-size="17" text-anchor="end">خيمة قيد التوزيع</text>
+
+    <text x="574" y="512" class="serif ivory" font-size="44" font-weight="800">480</text>
+    <text x="574" y="542" class="sans muted" font-size="18">families given 960 blankets</text>
+    <text x="948" y="570" class="arabic muted" font-size="17" text-anchor="end">عائلة تسلّمت 960 بطانية</text>
+
+    <text x="574" y="630" class="serif ivory" font-size="44" font-weight="800">3,000</text>
+    <text x="574" y="660" class="sans muted" font-size="18">hot meals and 3,000 loaves a day</text>
+    <text x="948" y="688" class="arabic muted" font-size="17" text-anchor="end">وجبة ساخنة و3000 رغيف يومياً</text>
+
+    <text x="574" y="734" class="sans gold" font-size="18">Donation tiers: £60 / £95 / £200</text>
+    <text x="948" y="762" class="arabic muted" font-size="17" text-anchor="end">مع جمعية العمل لأجل الإنسان</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1006" y="170" width="508" height="620" rx="16" fill="#1f2125" stroke="#8a1f2d" stroke-width="2"/>
+    <text x="1034" y="212" class="sans red" font-size="16" font-weight="800" letter-spacing="1.1">WHAT GAZA RECORDED</text>
+    <text x="1486" y="212" class="arabic red" font-size="16" font-weight="800" text-anchor="end">ما سجلته غزة</text>
+    <text x="1034" y="240" class="sans muted" font-size="16">OCHA situation report, 18 November 2026</text>
+
+    <text x="1034" y="300" class="serif ivory" font-size="40" font-weight="800">226,000</text>
+    <text x="1034" y="328" class="sans muted" font-size="18">people in 46,000 households hit by rain</text>
+    <text x="1486" y="354" class="arabic muted" font-size="17" text-anchor="end">شخصاً تضرروا من أمطار مطلع الشهر</text>
+
+    <text x="1034" y="410" class="serif ivory" font-size="40" font-weight="800">40,000</text>
+    <text x="1034" y="438" class="sans muted" font-size="18">shelters damaged, 9,000 beyond repair</text>
+    <text x="1486" y="464" class="arabic muted" font-size="17" text-anchor="end">مأوى تضرر، و9000 خارج الإصلاح</text>
+
+    <text x="1034" y="520" class="serif ivory" font-size="40" font-weight="800">150,000</text>
+    <text x="1034" y="548" class="sans muted" font-size="18">tents bought by aid groups, still outside</text>
+    <text x="1486" y="574" class="arabic muted" font-size="17" text-anchor="end">خيمة اشترتها المنظمات وبقيت خارج غزة</text>
+
+    <text x="1034" y="630" class="serif ivory" font-size="40" font-weight="800">60,000</text>
+    <text x="1034" y="658" class="sans muted" font-size="18">of 90,000 tents inside need replacing</text>
+    <text x="1486" y="684" class="arabic muted" font-size="17" text-anchor="end">خيمة من أصل 90 ألفاً تحتاج استبدالاً</text>
+
+    <text x="1034" y="734" class="sans gold" font-size="18">162 of 356 flood-risk sites winterised</text>
+    <text x="1486" y="762" class="arabic muted" font-size="17" text-anchor="end">162 موقعاً من 356 جرى تهيئته للشتاء</text>
+  </g>
+
+  <text x="86" y="846" class="sans muted" font-size="16">Sources: Palestinian Forum in Britain, as reported by Al-Quds Al-Arabi, Middle East Monitor and Al-Arab in the UK; OCHA situation report, 18 November 2026; IOM tent estimate</text>
+  <text x="86" y="874" class="arabic muted" font-size="15">المصادر: المنتدى الفلسطيني في بريطانيا كما نقلته القدس العربي وميدل إيست مونيتور والعرب في بريطانيا، وتقرير أوتشا في 18 تشرين الثاني 2026</text>
+  <text x="1544" y="874" class="sans gold" font-size="16" text-anchor="end">Times of Palestine</text>
+</svg>
