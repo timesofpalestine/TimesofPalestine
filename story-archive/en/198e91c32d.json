@@ -6,7 +6,13 @@
    "article": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/happy-hannukah-revenge-israeli-settlers-vandalise-palestinian-homes-occupied-west-bank",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-04T06:48:59+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "198e91c32d",
- "score": 76.44,
+ "score": 76.13,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
