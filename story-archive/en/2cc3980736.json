@@ -6,13 +6,7 @@
    "article": "https://www.hrw.org/news/2026/11/30/lebanon-israeli-militarys-school-visit-endangered-childrens-right-to-education",
    "name": "Human Rights Watch",
    "url": "https://www.hrw.org/",
-   "verified": true
-  },
-  {
-   "article": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-   "name": "The Guardian",
-   "url": "https://www.theguardian.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-11-30T17:30:00+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "2cc3980736",
- "score": 65.93,
+ "score": 65.91,
  "source": "Human Rights Watch",
  "source_id": "hrw",
  "source_url": "https://www.hrw.org/",
