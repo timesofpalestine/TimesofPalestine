@@ -6,7 +6,19 @@
    "article": "https://www.al-monitor.com/originals/2026/12/west-bank-christian-town-celebrates-christmas-despite-settler-attacks",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas",
+   "name": "Mondoweiss",
+   "url": "https://mondoweiss.net/",
+   "verified": true
+  },
+  {
+   "article": "http://www.democracynow.org/2026/12/4/west_bank_churches",
+   "name": "Democracy Now!",
+   "url": "https://www.democracynow.org/",
+   "verified": true
   }
  ],
  "date": "2026-12-04T14:30:37+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "e027fd3080",
- "score": 76.26,
+ "score": 76.0,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
