@@ -1,0 +1,39 @@
+{
+ "brief": "النازحون في غزة يواجهون كارثة إنسانية جديدة مع الأمطار الشتوية، إذ تغرق خيامهم وتتشكل برك مائية حول مناطق النزوح. يعاني مئات آلاف الفلسطينيين، بينهم أطفال، من خطر الموت غرقاً وسط ظروف معيشية بالغة الصعوبة.\n\nوتحول الأمطار من مجرد فصل موسمي إلى تهديد مباشر لحياة النازحين الذين يفتقرون إلى مأوى آمن يحميهم من العوامل الجوية القاسية. فقد نزح هؤلاء مرات عديدة قبل أن يجدوا أنفسهم اليوم يغرقون في الماء والطين.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.net/politics/2026/12/4/%d8%ba%d8%b2%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%b4%d8%aa%d8%a7%d8%a1-%d8%ba%d8%b1%d9%82-%d8%b3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%b1?traffic_source=rss",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/",
+   "verified": false
+  },
+  {
+   "article": "https://felesteen.news/post/191559/%D8%B3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1-%D8%B7%D9%81%D9%84-%D8%BA%D9%8A%D8%A8%D9%87-%D8%A7%D9%84%D9%85%D8%B7%D8%B1",
+   "name": "صحيفة فلسطين",
+   "url": "https://felesteen.news/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-04T14:28:28+00:00",
+ "dek": "لم تعد الأمطار في غزة مجرد فصل عابر من الشتاء، فبين خيام تغرق وبرك تتشكل قرب أماكن النزوح، يجد مئات آلاف الفلسطينيين، وبينهم أطفال، أنفسهم في مواجهة خطر الموت غرقا.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/908-1796383982.jpg?resize=1920%2C1280&quality=80",
+ "lang": "ar",
+ "link": "https://www.aljazeera.net/politics/2026/12/4/%d8%ba%d8%b2%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%b4%d8%aa%d8%a7%d8%a1-%d8%ba%d8%b1%d9%82-%d8%b3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%b1?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "الجزيرة نت",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.net/politics/2026/12/4/%d8%ba%d8%b2%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%b4%d8%aa%d8%a7%d8%a1-%d8%ba%d8%b1%d9%82-%d8%b3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%b1?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "f78c944494",
+ "score": 47.82,
+ "source": "الجزيرة نت",
+ "source_id": "aja",
+ "source_url": "https://www.aljazeera.net/",
+ "title": "أمطار غزة تهدد مئات الآلاف في مخيمات النزوح بالغرق"
+}

@@ -7,6 +7,12 @@
    "name": "Shehab Wire (EN)",
    "url": "https://shehabnews.com/",
    "verified": false
+  },
+  {
+   "article": "https://t.me/maannews/38256",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
   }
  ],
  "date": "2026-12-04T14:34:51+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "909c46343c",
- "score": 62.19,
+ "score": 61.91,
  "source": "Shehab Wire (EN)",
  "source_id": "shehab-en",
  "source_url": "https://shehabnews.com/",
