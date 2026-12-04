@@ -1,0 +1,33 @@
+{
+ "brief": "The US military announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, according to The Guardian. Major General Jasper Jeffers described a vague mission to \"establish security and control and facilitate demilitarisation,\" without specifying the troops' host nation or precise operational scope.\n\nThe deployment comes as Palestinians face the winter without promised humanitarian relief. The timing and scale of the troop presence remain unclear, with no details provided on how long forces would remain or what specific security arrangements they would oversee.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-03T20:06:58+00:00",
+ "dek": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a…",
+ "dup_of": null,
+ "image": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=725b0fe9a937e443d5d5935ca611169f",
+ "lang": "en",
+ "link": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "The Guardian",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "c5f2aa523f",
+ "score": 38.46,
+ "source": "The Guardian",
+ "source_id": "guardian",
+ "source_url": "https://www.theguardian.com/",
+ "title": "US military plans to deploy 500 troops to Gaza by January"
+}
