@@ -1,0 +1,51 @@
+{
+ "brief": "A newborn died from exposure to cold in a tent in Gaza, Al Jazeera English reported. The death occurred as displaced Palestinians shelter in makeshift camps across the territory.\n\nThe casualty took place as an international stabilization force prepared to deploy to the region. Gaza's humanitarian situation has worsened following months of conflict, with shortages of fuel, medical supplies, and adequate shelter leaving vulnerable populations including infants at heightened risk.",
+ "cat": "health",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://english.pnn.ps/news/48411",
+   "name": "Palestine News Network",
+   "url": "https://english.pnn.ps/",
+   "verified": true
+  },
+  {
+   "article": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains",
+   "name": "Mondoweiss",
+   "url": "https://mondoweiss.net/",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/eyesonpal/53980",
+   "name": "Eye on Palestine",
+   "url": "https://t.me/eyesonpal",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-04T18:12:02+00:00",
+ "dek": "A newborn dies from the cold in a Gaza tent as the international stabilisation force prepares to deploy.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796407912.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "64791c9713",
+ "score": 49.37,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Newborn dies from cold in Gaza tent amid humanitarian crisis"
+}
