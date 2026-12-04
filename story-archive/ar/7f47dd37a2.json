@@ -1,0 +1,33 @@
+{
+ "brief": "في منطقة القصاص، يعيش أب فلسطيني مع أطفاله داخل خيمة غارقة بالمياه، مواجهاً تقلبات الطقس الشتوي القاسي بلا ملجأ آمن.\n\nالنزوح القسري أرغم العائلة على العيش في ظروف إنسانية صعبة، فقدان المأوى الآدمي جعلهم يلتجئون إلى مأوى مؤقت لا يوفر الحماية الأساسية من العناصر الطبيعية.\n\nواقع العائلة يعكس معاناة آلاف النازحين في قطاع غزة الذين يفتقرون إلى ملاجئ ملائمة بسبب الدمار الواسع للبنية التحتية والمباني السكنية.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://palinfo.com/news/2026/12/04/1125548",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-04T00:53:59+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news-ar.svg",
+ "lang": "ar",
+ "link": "https://palinfo.com/news/2026/12/04/1125548",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "7f47dd37a2",
+ "score": 48.56,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "أب يأوي أطفاله إلى خيمة غارقة وسط الشتاء في القصاص"
+}
