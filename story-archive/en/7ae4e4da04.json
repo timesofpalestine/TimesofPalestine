@@ -1,0 +1,39 @@
+{
+ "brief": "The United Nations called on Israel and Hamas to remove barriers impeding humanitarian relief as severe weather batters Gaza, according to Al Jazeera English. Israeli restrictions have hampered aid delivery operations, the UN said, while the Board of Peace documented allegations of interference by Hamas.\n\nStorms sweeping across Gaza compound the crisis facing a population already dependent on international assistance. Both sides face competing accusations over control of aid flows, a point of friction that has persisted throughout the conflict.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-04T09:09:16+00:00",
+ "dek": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "7ae4e4da04",
+ "score": 63.75,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "UN urges Israel, Hamas to clear obstacles blocking Gaza aid during storms"
+}
