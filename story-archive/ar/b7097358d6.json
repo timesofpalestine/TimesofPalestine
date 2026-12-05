@@ -9,10 +9,16 @@
    "verified": false
   },
   {
+   "article": "https://t.me/Palinfo/330586",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  },
+  {
    "article": "https://t.me/gazaalannet/85648",
    "name": "غزة الآن · تيليغرام",
    "url": "https://t.me/gazaalannet",
-   "verified": false
+   "verified": true
   }
  ],
  "date": "2026-12-05T18:07:09+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "b7097358d6",
- "score": 49.59,
+ "score": 49.34,
  "source": "شبكة قدس · تيليغرام",
  "source_id": "tg-qudsn",
  "source_url": "https://t.me/QudsN",
