@@ -13,6 +13,12 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
+  },
+  {
+   "article": "https://t.me/gazaalannet/85648",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": false
   }
  ],
  "date": "2026-12-04T08:15:37+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "0fd8bb180e",
- "score": 39.24,
+ "score": 39.02,
  "source": "شبكة قدس الإخبارية",
  "source_id": "qudsn",
  "source_url": "https://qudsn.co/",
