@@ -1,0 +1,33 @@
+{
+ "brief": "حذّرت منصة «غزة الآن» من احتمال انقطاع مؤقت عن النشر بسبب ضعف الاتصال بالإنترنت والمنخفض الجوي الشديد الذي يضرب قطاع غزة حالياً.\n\nطلبت المنصة متابعيها مشاركة منشوراتها وروابط صفحاتها لضمان وصول الأخبار إلى أكبر عدد ممكن من القراء خلال فترة التعطل المتوقعة.\n\nودعت المنصة الجمهور للقيام بدور وسيط في نشر معلومات الأحداث في غزة، إذ تتعذر متابعتها لعملية الإرسال المباشر.",
+ "cat": "social",
+ "corroborating_sources": [
+  {
+   "article": "https://t.me/gazaalannet/85630",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-04T22:24:06+00:00",
+ "dek": "نرجو منكم مشاركة منشوراتنا وروابط صفحاتنا، فقد ننقطع عن النشر قليلاً بسبب ضعف الإنترنت والمنخفض الجوي الشديد الذي يضرب قطاع غزة في هذه اللحظات. كونوا صوتنا حتى نعود إليكم، وساهموا في إيصال أخبار غزة إلى أكبر عدد ممكن.",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-social-ar.svg",
+ "lang": "ar",
+ "link": "https://t.me/gazaalannet/85630",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "ef11c3a20c",
+ "score": 46.48,
+ "source": "غزة الآن · تيليغرام",
+ "source_id": "tg-gazanow",
+ "source_url": "https://t.me/gazaalannet",
+ "title": "منصة غزة الآن تحذّر من انقطاع النشر بسبب الطقس والإنترنت"
+}

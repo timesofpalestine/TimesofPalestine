@@ -7,12 +7,6 @@
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
    "verified": false
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": false
   }
  ],
  "date": "2026-12-04T20:21:51+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "ccbfc50274",
- "score": 45.3,
+ "score": 45.07,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
