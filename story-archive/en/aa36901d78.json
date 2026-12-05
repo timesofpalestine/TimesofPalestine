@@ -6,13 +6,7 @@
    "article": "https://t.me/maannews/38262",
    "name": "Maan Wire (EN)",
    "url": "https://www.maannews.net/",
-   "verified": true
-  },
-  {
-   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-   "name": "Al Jazeera English",
-   "url": "https://www.aljazeera.com/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://t.me/eyesonpal/53998",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "aa36901d78",
- "score": 40.12,
+ "score": 39.8,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",

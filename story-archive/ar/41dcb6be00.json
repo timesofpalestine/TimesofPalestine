@@ -13,12 +13,18 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
+  },
+  {
+   "article": "https://t.me/Palinfo/330594",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
   }
  ],
  "date": "2026-12-05T06:03:39+00:00",
  "dek": "توقعت دائرة الأرصاد الجوية أن يستمر تأثر البلاد بالمنخفض الجوي، والكتلة الهوائية الباردة المرافقة له، ولا يطرأ تغير يذكر على ظهرت المقالة حالة الطقس: منخفضان جويان متتاليان وأمطار غزيرة حتى الثلاثاء أولاً على تلفزيون فلسطين.",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-news-b-ar.svg",
+ "image": "/media/times-of-palestine-cover-news-ar.svg",
  "lang": "ar",
  "link": "https://www.pbc.ps/8785-202",
  "max_age_hours": 72,
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "41dcb6be00",
- "score": 39.56,
+ "score": 39.25,
  "source": "تلفزيون فلسطين",
  "source_id": "pbc",
  "source_url": "https://www.pbc.ps/",
