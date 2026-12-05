@@ -6,7 +6,13 @@
    "article": "https://pchrgaza.org/israel-kills-19-palestinians-including-a-woman-and-five-children-as-heavy-rains-flood-thousands-of-displaced-palestinians-tents-in-gaza",
    "name": "Palestinian Centre for Human Rights",
    "url": "https://pchrgaza.org/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://electronicintifada.net/blogs/nora-barrows-friedman/israel-bombs-gaza-winter-rains-flood-families-tents",
+   "name": "Electronic Intifada",
+   "url": "https://electronicintifada.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-03T16:30:04+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "5949c0b920",
- "score": 83.23,
+ "score": 83.2,
  "source": "Palestinian Centre for Human Rights",
  "source_id": "pchr",
  "source_url": "https://pchrgaza.org/",
