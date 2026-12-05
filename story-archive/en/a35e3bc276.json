@@ -1,0 +1,33 @@
+{
+ "brief": "Twelve displacement camps across Gaza flooded overnight as heavy storms battered the territory, forcing residents already displaced by conflict to seek shelter elsewhere. The flooding compounded an ongoing humanitarian crisis in camps where hundreds of thousands live in inadequate conditions, Al Jazeera English reported.\n\nThe World Health Organization warned that flooding is fueling a meningitis outbreak in Gaza. Health officials have documented cases across the territory as waterborne diseases spread through the crowded camps, adding pressure on an already strained health system struggling to treat the displaced population.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-05T09:27:29+00:00",
+ "dek": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b13ccc761419-1796459719.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "a35e3bc276",
+ "score": 63.73,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Storm floods displace thousands in Gaza amid disease outbreak"
+}
