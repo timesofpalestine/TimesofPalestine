@@ -1,0 +1,51 @@
+{
+ "brief": "أغرقت مياه الأمطار الغزيرة 12 مخيماً يؤوي أكثر من 4 آلاف نازح في قطاع غزة، بحسب المكتب الإعلامي الحكومي. شملت الكارثة مناطق دير البلح والمواصي، حيث اختلطت المياه برواسب الصرف الصحي وأقتلعت الرياح خيام النازحين.\n\nتضافرت عوامل الطقس على تفاقم الأوضاع في المخيمات، إذ هبت رياح قوية اقتلعت خيام متهالكة أصلاً، بينما راحت الأمطار تغمر الممرات والمساحات المحيطة.\n\nتعاني المخيمات من ظروف صحية حرجة جراء اختلاط المياه الملوثة، في سياق أزمة إنسانية متفاقمة في غزة.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.net/video/2026/12/5/%d9%85%d8%b4%d8%a7%d9%87%d8%af-%d8%aa%d9%88%d8%ab%d9%82-%d8%ba%d8%b1%d9%82-%d8%ae%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%a8%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/gazaalannet/85633",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/Palinfo/330539",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/QudsN/755782",
+   "name": "شبكة قدس · تيليغرام",
+   "url": "https://t.me/QudsN",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-05T08:48:52+00:00",
+ "dek": "أغرقت مياه الأمطار الغزيرة 12 مخيما تؤوي أكثر من 4 آلاف نازح في قطاع غزة، بالتزامن مع اختلاط المياه بالصرف الصحي واقتلاع الرياح للخيام المتهالكة في دير البلح والمواصي، وفق المكتب الإعلامي الحكومي.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796471316.jpg?resize=1920%2C1080&quality=80",
+ "lang": "ar",
+ "link": "https://www.aljazeera.net/video/2026/12/5/%d9%85%d8%b4%d8%a7%d9%87%d8%af-%d8%aa%d9%88%d8%ab%d9%82-%d8%ba%d8%b1%d9%82-%d8%ae%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%a8%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "الجزيرة نت",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.net/video/2026/12/5/%d9%85%d8%b4%d8%a7%d9%87%d8%af-%d8%aa%d9%88%d8%ab%d9%82-%d8%ba%d8%b1%d9%82-%d8%ae%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%a8%d8%ba%d8%b2%d8%a9?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "85fb778790",
+ "score": 61.7,
+ "source": "الجزيرة نت",
+ "source_id": "aja",
+ "source_url": "https://www.aljazeera.net/",
+ "title": "الأمطار الغزيرة تغرق مخيمات النازحين بغزة"
+}
