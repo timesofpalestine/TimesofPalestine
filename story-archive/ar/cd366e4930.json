@@ -1,0 +1,33 @@
+{
+ "brief": "وسط ظروف احتجاز قاسية، يصعّد وزير الأمن القومي الإسرائيلي إيتمار بن غفير إجراءات تنكيلية ضد الأسرى الفلسطينيين، بحسب المركز الفلسطيني للإعلام. تشمل الإجراءات تقليص الخدمات الطبية والعزل الانفرادي المطول وسوء التغذية.\n\nيواجه الأسرى إعطاءات دوائية غير محددة الهوية، مما يثير تخوفات من تأثيرات صحية مجهولة. تأتي هذه الإجراءات ضمن سياسة توصيفها المصادر الفلسطينية بأنها عقابية منهجية ضد معتقلي السلطات الإسرائيلية.",
+ "cat": "prisoners",
+ "corroborating_sources": [
+  {
+   "article": "https://palinfo.com/news/2026/12/05/1125624",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-05T06:37:27+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Itamar%20Ben%20Gvir.jpg?width=640",
+ "lang": "ar",
+ "link": "https://palinfo.com/news/2026/12/05/1125624",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Itamar Ben Gvir — Wikimedia Commons",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/File:Itamar_Ben_Gvir.jpg",
+  "rightsBasis": "wikimedia-cc",
+  "source": "https://commons.wikimedia.org/wiki/File:Itamar_Ben_Gvir.jpg"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "cd366e4930",
+ "score": 49.5,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "بن غفير يشدد قيود الأسرى الفلسطينيين"
+}
