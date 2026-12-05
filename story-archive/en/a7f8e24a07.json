@@ -6,19 +6,13 @@
    "article": "https://english.pnn.ps/news/48411",
    "name": "Palestine News Network",
    "url": "https://english.pnn.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains",
-   "name": "Mondoweiss",
-   "url": "https://mondoweiss.net/",
-   "verified": true
+   "verified": false
   },
   {
    "article": "https://t.me/eyesonpal/53980",
    "name": "Eye on Palestine",
    "url": "https://t.me/eyesonpal",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-03T08:51:00+00:00",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "a7f8e24a07",
- "score": 30.49,
+ "score": 30.29,
  "source": "Palestine News Network",
  "source_id": "pnn",
  "source_url": "https://english.pnn.ps/",
