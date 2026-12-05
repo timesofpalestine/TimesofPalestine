@@ -6,7 +6,13 @@
    "article": "https://shehabnews.net/ar/post?id=171753&slug=%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D8%BA%D8%B1%D9%82-12-%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D9%8B-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
    "name": "Shehab Wire (EN)",
    "url": "https://shehabnews.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/maannews/38262",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": true
   },
   {
    "article": "https://news.un.org/feed/view/en/story/2026/12/1168930",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "c54589a4c8",
- "score": 63.16,
+ "score": 62.95,
  "source": "Shehab Wire (EN)",
  "source_id": "shehab-en",
  "source_url": "https://shehabnews.com/",

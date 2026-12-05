@@ -1,0 +1,39 @@
+{
+ "brief": "Bassem Omeir, a Palestinian detainee, has died in Israeli custody due to medical neglect, according to Al Jazeera English. Rights groups documented the death as part of a broader pattern of Palestinian fatalities in Israeli prisons since the start of Israel's military operation in Gaza.\n\nOmeir is among 93 Palestinians known to have died in Israeli custody during the conflict. The death raises renewed concerns about conditions and medical care for Palestinian prisoners held by Israeli authorities.",
+ "cat": "prisoners",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
+   "name": "Drop Site News",
+   "url": "https://www.dropsitenews.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-04T23:47:16+00:00",
+ "dek": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b134060eb-1796423777.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "dec0eaf761",
+ "score": 45.03,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say"
+}
