@@ -13,6 +13,12 @@
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
    "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/france-expels-pro-palestinian-swedish-academic",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-04T23:30:24+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "e7c251fa35",
- "score": 49.97,
+ "score": 49.49,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
