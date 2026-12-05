@@ -13,6 +13,12 @@
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
    "verified": true
+  },
+  {
+   "article": "https://t.me/eyesonpal/53998",
+   "name": "Eye on Palestine",
+   "url": "https://t.me/eyesonpal",
+   "verified": false
   }
  ],
  "date": "2026-12-05T06:50:50+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "aa36901d78",
- "score": 43.64,
+ "score": 43.43,
  "source": "Maan Wire (EN)",
  "source_id": "maan-en",
  "source_url": "https://www.maannews.net/",

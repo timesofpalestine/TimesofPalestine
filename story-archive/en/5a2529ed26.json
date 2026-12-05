@@ -1,0 +1,39 @@
+{
+ "brief": "A five-year-old Palestinian child died by drowning as winter storms flooded Gaza, Drop Site News reported. The death marks the fourth consecutive winter in which Palestinian children have died from exposure to harsh weather conditions in the territory.\n\nIsrael's ongoing blockade of Gaza has left residents vulnerable to seasonal hazards, with inadequate shelter and infrastructure limiting protection from winter weather. The blockade restricts the movement of goods and materials needed for housing repairs and flood prevention measures.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+   "name": "Drop Site News",
+   "url": "https://www.dropsitenews.com/",
+   "verified": true
+  },
+  {
+   "article": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "name": "UN News",
+   "url": "https://news.un.org/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-04T00:06:40+00:00",
+ "dek": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
+ "dup_of": null,
+ "image": "https://substackcdn.com/image/fetch/$s_!Oe5_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0739df9b-3a80-4c57-8397-a8538532f4c8_2930x1636.heic",
+ "lang": "en",
+ "link": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Drop Site News",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "5a2529ed26",
+ "score": 36.09,
+ "source": "Drop Site News",
+ "source_id": "dropsite",
+ "source_url": "https://www.dropsitenews.com/",
+ "title": "Palestinian child drowns in Gaza floods amid winter storms"
+}
