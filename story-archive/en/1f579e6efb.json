@@ -1,0 +1,33 @@
+{
+ "brief": "Israel arrested six of its citizens on suspicion of espionage for Iran, the Ma'an news agency reported. One of those detained was an Israeli soldier. Military and security services carried out the operation as part of counterintelligence work.\n\nAuthorities have not disclosed the identities of the six detainees, the specific charges they face, or details of the alleged intelligence activities.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173398.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-06T07:56:28+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173398.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "1f579e6efb",
+ "score": 34.49,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Israel detains six citizens accused of spying for Iran"
+}

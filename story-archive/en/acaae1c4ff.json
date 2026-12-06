@@ -1,0 +1,33 @@
+{
+ "brief": "Settlers stormed the Al-Aqsa Mosque compound in occupied East Jerusalem, the Ma'an news agency reported. The intrusion marks another breach of the holy site's sanctity amid ongoing tensions over access to the contested location.\n\nThe mosque, Islam's third-holiest site, has seen repeated incursions by Israeli settlers and military forces in recent years. Such incidents typically trigger Palestinian condemnation and regional concern over religious freedom and protection of Muslim holy places.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173399.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-06T08:29:57+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173399.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "acaae1c4ff",
+ "score": 49.87,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Settlers storm Al-Aqsa Mosque compound"
+}
