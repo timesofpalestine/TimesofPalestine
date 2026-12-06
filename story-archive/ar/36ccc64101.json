@@ -1,0 +1,33 @@
+{
+ "brief": "بحسب المركز الفلسطيني للإعلام، يعيش فلسطينيون في مصر في ظروف مختلفة عما كانت عليه سابقاً، إذ تبدلت حقوقهم بين فترات زمنية متعاقبة. ويشير العنوان إلى أن هؤلاء الفلسطينيين موزعون في عموم أراضي مصر دون تركز في مخيمات منظمة كما هو الحال في دول عربية أخرى.\n\nيعكس الوضع تحولات جذرية في معاملة الدولة المصرية للاجئين الفلسطينيين، حيث اختلفت السياسات والقوانين المنظمة لإقامتهم وحقوقهم الاجتماعية والاقتصادية والقانونية عبر عهود سياسية متتالية.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://palinfo.com/news/2026/12/06/1125592",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-06T08:56:29+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news-ar.svg",
+ "lang": "ar",
+ "link": "https://palinfo.com/news/2026/12/06/1125592",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "36ccc64101",
+ "score": 49.96,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "فلسطينيون في مصر يواجهون تغييراً في أوضاعهم القانونية"
+}
