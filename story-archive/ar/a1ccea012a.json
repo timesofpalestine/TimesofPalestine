@@ -6,7 +6,19 @@
    "article": "https://t.me/gazaalannet/85747",
    "name": "غزة الآن · تيليغرام",
    "url": "https://t.me/gazaalannet",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/Palinfo/330698",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/QudsN/756089",
+   "name": "شبكة قدس · تيليغرام",
+   "url": "https://t.me/QudsN",
+   "verified": true
   }
  ],
  "date": "2026-12-06T19:31:41+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "a1ccea012a",
- "score": 49.84,
+ "score": 49.34,
  "source": "غزة الآن · تيليغرام",
  "source_id": "tg-gazanow",
  "source_url": "https://t.me/gazaalannet",
