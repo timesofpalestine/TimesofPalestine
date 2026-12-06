@@ -1,0 +1,45 @@
+{
+ "brief": "An Israeli airstrike on a residential apartment in Gaza City killed four people and wounded nine others, Shehab Wire reported. The strike targeted a building in the central part of the city.\n\nSeparate Israeli operations in Khan Younis and Gaza City included shelling of displacement camps and artillery fire, according to the report. The incidents were part of an ongoing pattern of strikes across the Gaza Strip.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://shehabnews.net/ar/post?id=171904&slug=4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%889-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%B4%D9%82%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-strike-gaza-apartment-report-says",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-06T04:52:00+00:00",
+ "dek": "An Israeli airstrike on a residential apartment in Gaza City killed four people and wounded nine others, Shehab Wire reported. The strike targeted a building in the central part of the city.",
+ "dup_of": null,
+ "image": "https://fsn1.your-objectstorage.com/shehab/uploads/2026/12/file_6b14eb848b0c4.webp",
+ "lang": "en",
+ "link": "https://shehabnews.net/ar/post?id=171904&slug=4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%889-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%B4%D9%82%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Shehab Wire (EN)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://shehabnews.net/ar/post?id=171904&slug=4-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%889-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%B4%D9%82%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "6c8f269dae",
+ "score": 63.12,
+ "source": "Shehab Wire (EN)",
+ "source_id": "shehab-en",
+ "source_url": "https://shehabnews.com/",
+ "title": "Israeli strike kills four in Gaza City apartment"
+}
