@@ -1,0 +1,33 @@
+{
+ "brief": "Settlers attacked crews from a village council in Nablus, the Ma'an news agency reported, wounding two workers in the assault. The incident involved gunfire directed at the Palestinian staff members as they carried out their duties.\n\nThe attack occurred in an area where tensions between Palestinian communities and Israeli settlers remain high, with such confrontations recurring regularly in the occupied West Bank.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.maannews.net/news/2173414.html",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-06T11:53:29+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-westbank.svg",
+ "lang": "en",
+ "link": "https://www.maannews.net/news/2173414.html",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "1f7a3c7b37",
+ "score": 49.45,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Settlers attack Palestinian village council workers in Nablus, injure two"
+}
