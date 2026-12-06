@@ -13,6 +13,12 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
+  },
+  {
+   "article": "https://www.aljazeera.net/news/2026/12/6/%d9%85%d9%86%d8%ae%d9%81%d8%b6%d8%a7%d8%aa-%d8%ba%d8%b2%d8%a9-%d8%aa%d8%ba%d8%b1%d9%82-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d9%81%d9%8a-%d8%ae%d9%8a%d8%a7%d9%85%d9%87%d9%85?traffic_source=rss",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/",
+   "verified": false
   }
  ],
  "date": "2026-12-05T06:50:50+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "aa36901d78",
- "score": 28.72,
+ "score": 28.52,
  "source": "وكالة معا (حصري)",
  "source_id": "maan",
  "source_url": "https://www.maannews.net/",
