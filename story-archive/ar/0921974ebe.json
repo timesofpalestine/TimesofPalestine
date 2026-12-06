@@ -1,0 +1,45 @@
+{
+ "brief": "الرياح العاتية والأمطار الغزيرة تضرب قطاع غزة حالياً، مما أسفر عن اقتلاع وتطاير عدد من خيام النازحين، بحسب المركز الفلسطيني للإعلام. تفاقم الأحوال الجوية السيئة الأوضاع الإنسانية الصعبة التي يعاني منها السكان.\n\nتأتي هذه الحوادث وسط أزمة نزوح واسعة في القطاع، حيث يقيم آلاف الفلسطينيين في خيام مؤقتة في ظروف بالغة الصعوبة، ما يجعلهم عرضة للمخاطر الناجمة عن التقلبات المناخية.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://t.me/Palinfo/330698",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/QudsN/756089",
+   "name": "شبكة قدس · تيليغرام",
+   "url": "https://t.me/QudsN",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/gazaalannet/85747",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-06T18:11:46+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-gaza-ar.svg",
+ "lang": "ar",
+ "link": "https://t.me/Palinfo/330698",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "0921974ebe",
+ "score": 62.74,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "رياح عاتية وأمطار تقتلع خيام النازحين بغزة"
+}
