@@ -19,18 +19,12 @@
    "name": "صحيفة فلسطين",
    "url": "https://felesteen.news/",
    "verified": true
-  },
-  {
-   "article": "https://www.alquds.co.uk/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84-%d8%b3%d8%aa%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d9%8a%d9%86-%d8%a3%d8%ad%d8%af%d9%87%d9%85-%d8%ac%d9%86%d8%af%d9%8a-%d9%84%d9%84%d8%a7%d8%b4",
-   "name": "القدس العربي",
-   "url": "https://www.alquds.co.uk/",
-   "verified": true
   }
  ],
  "date": "2026-12-06T07:56:28+00:00",
  "dek": "",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-news-b-ar.svg",
+ "image": "/media/times-of-palestine-cover-news-ar.svg",
  "lang": "ar",
  "link": "https://www.maannews.net/news/2173398.html",
  "max_age_hours": 72,
@@ -43,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "1f579e6efb",
- "score": 32.36,
+ "score": 32.04,
  "source": "وكالة معا (حصري)",
  "source_id": "maan",
  "source_url": "https://www.maannews.net/",

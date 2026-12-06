@@ -6,13 +6,7 @@
    "article": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
    "name": "Drop Site News",
    "url": "https://www.dropsitenews.com/",
-   "verified": true
-  },
-  {
-   "article": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-   "name": "UN News",
-   "url": "https://news.un.org/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-04T00:06:40+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "5a2529ed26",
- "score": 22.6,
+ "score": 22.28,
  "source": "Drop Site News",
  "source_id": "dropsite",
  "source_url": "https://www.dropsitenews.com/",
