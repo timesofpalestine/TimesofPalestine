@@ -1,0 +1,33 @@
+{
+ "brief": "The Al-Qassam Brigades, the military wing of Hamas, reported six deaths and additional injuries resulting from an operation in Gaza, according to Maan Wire. The brigades did not specify the nature of the operation or the circumstances surrounding the casualties.\n\nNo further details were immediately available regarding the location of the operation within Gaza or the identities of those killed and wounded.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://t.me/maannews/38293",
+   "name": "Maan Wire (EN)",
+   "url": "https://www.maannews.net/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T07:45:57+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "https://cdn4.telesco.pe/file/STT-gUQ2L4lSCuGczMMaX75O_26rZmUH7pHcuPgB7H5r0lcn_RvyLWdSH_12BWTVuZReJIomNlPTFh0RyE1XS2z-YykcIXKaJYhAa0bRNpQiDjN5JScXMWu9TPCjL9k1gkS7wGYj3lZi4XXXE0hXSZh_j7Z0CPm5520QS2Mj5-XLm4C89QoMsTt6WWxTnNxWjqQXtVaZcsCh_XKMMqOWt3ME3MQkk_Li_jbGhrWFn7PJq4JKsLJSj_RSpgUlL4lYKOrLqzB0Vj1Zc7EOgm7izT0CJNW0mtbuPbaCp5_LMP8sJlIh3r0oOK4v0Yn_LP7Qs5Z9pjYXP9-vod7_FLNcdw",
+ "lang": "en",
+ "link": "https://t.me/maannews/38293",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Maan Wire (EN)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://t.me/maannews/38293"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "26a84803bd",
+ "score": 62.82,
+ "source": "Maan Wire (EN)",
+ "source_id": "maan-en",
+ "source_url": "https://www.maannews.net/",
+ "title": "Al-Qassam reports six killed in Gaza operation"
+}
