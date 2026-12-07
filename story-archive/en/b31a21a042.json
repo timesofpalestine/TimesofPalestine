@@ -1,0 +1,33 @@
+{
+ "brief": "An Israeli court approved a six-month administrative detention order against Palestinian student activist Mahdi Tounsi, The Guardian reported. Rights groups condemned the decision, characterizing his detention without trial as part of a broader crackdown against Arab citizens and Palestinians.\n\nTounsi, a Hebrew University student, has been held without formal charges under administrative detention, a practice that permits authorities to hold detainees without trial for renewable periods. Human rights organizations have repeatedly criticized the use of such orders, particularly against Palestinian activists and students.",
+ "cat": "prisoners",
+ "corroborating_sources": [
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T14:50:17+00:00",
+ "dek": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against Palestinian student activist Mahdi Tounsi,…",
+ "dup_of": null,
+ "image": "https://i.guim.co.uk/img/media/75ee863798fa33ea76b1068be4b05b1d59561d3d/1698_614_2516_2013/master/2516.jpg?width=140&quality=85&auto=format&fit=max&s=98103a86a31107bd2a44303698c58004",
+ "lang": "en",
+ "link": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "The Guardian",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "b31a21a042",
+ "score": 49.79,
+ "source": "The Guardian",
+ "source_id": "guardian",
+ "source_url": "https://www.theguardian.com/",
+ "title": "Israeli court extends detention of Palestinian Hebrew University student"
+}

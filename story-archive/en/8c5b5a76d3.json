@@ -6,13 +6,7 @@
    "article": "https://zeteo.com/p/will-aoc-run-for-senate-and-aes-for",
    "name": "Zeteo",
    "url": "https://zeteo.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-07T12:15:45+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "8c5b5a76d3",
- "score": 48.32,
+ "score": 48.01,
  "source": "Zeteo",
  "source_id": "zeteo",
  "source_url": "https://zeteo.com/",
