@@ -6,7 +6,13 @@
    "article": "https://t.me/Palinfo/330738",
    "name": "المركز الفلسطيني للإعلام",
    "url": "https://t.me/palinfo",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/QudsN/756163",
+   "name": "شبكة قدس · تيليغرام",
+   "url": "https://t.me/QudsN",
+   "verified": true
   },
   {
    "article": "https://felesteen.news/post/191734/%D8%A3%D8%BA%D8%B1%D9%82%D9%88%D9%87%D8%A7-%D9%82%D8%A8%D9%84-%D8%A3%D9%86-%D8%AA%D9%85%D8%B7%D8%B1-%D8%BA%D8%B2%D8%A9-%D8%BA%D8%A7%D8%B1%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9",
@@ -17,7 +23,7 @@
  ],
  "date": "2026-12-07T05:32:35+00:00",
  "dek": "",
- "dup_of": "f77c8aba96",
+ "dup_of": null,
  "image": "https://cdn4.telesco.pe/file/K6KmRpG1ll3QGz_cLsnC-d0jzdiIFsIa_8fahdsV1zZQ6SAdZT0XcWfTzjIuVi-NycIDmjVZNeg6lrxUxEpsafyovd5DDmS386V6C99QaKPIMpSqzveXinboqYf9QeloTsrQ4lBLbyvt7I4M-O7OJq4DPQRSz3m-kkVKAQqZxM1pCzcLWWmEUZfQMDjMDLHdERQOXptQSEIxwA-zBlut0gmuu887KXZ1hqNHiuiVyTpcx0n26TMNN-odMmUAEf8u-vwOm95lGcuXKiy4o0Vn2i9cosI_Gg1aY4xOueCeMMsthwhXKrRxR62UN2evzOcVRFxYeTeNn2aw0PUSpiCrbQ.jpg",
  "lang": "ar",
  "link": "https://t.me/Palinfo/330738",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "b6a9e0785a",
- "score": 48.35,
+ "score": 48.18,
  "source": "المركز الفلسطيني للإعلام",
  "source_id": "tg-palinfo",
  "source_url": "https://t.me/palinfo",
