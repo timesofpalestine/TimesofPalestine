@@ -6,6 +6,12 @@
    "article": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
+   "verified": false
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/more-100000-tents-damaged-storms-gaza",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
    "verified": true
   },
   {
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "99485aa269",
- "score": 48.91,
+ "score": 48.58,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
