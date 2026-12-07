@@ -1,0 +1,33 @@
+{
+ "brief": "UN Secretary-General António Guterres warned that the world faces a \"full-scale assault\" on humanitarian law, citing conflicts from Gaza to Ukraine as evidence of widespread disregard for protections governing civilian safety, Al Jazeera English reported. Guterres highlighted systematic violations across multiple active conflicts that undermine international legal frameworks designed to shield noncombatants from harm.\n\nThe warning reflects mounting concerns over how belligerents in major conflicts have increasingly disregarded established rules of war. The UN chief's statement connects patterns of civilian harm across geographically distant theaters, suggesting a broader erosion of commitment to laws meant to constrain warfare itself.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T14:09:42+00:00",
+ "dek": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1690768522-1796640886.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "a5bd3ba320",
+ "score": 48.59,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "UN chief warns of global assault on humanitarian law"
+}
