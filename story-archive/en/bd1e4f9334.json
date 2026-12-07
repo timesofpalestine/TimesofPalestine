@@ -1,0 +1,51 @@
+{
+ "brief": "Israeli opposition leader Gadi Eisenkot announced the formation of an \"emergency government,\" according to Al Jazeera English, in a move that threatens Prime Minister Benjamin Netanyahu's political standing. The announcement pits Eisenkot directly against Netanyahu's continued leadership.\n\nDetails of the emergency government's composition and stated objectives remain unclear from the available reporting. Eisenkot's initiative comes amid ongoing domestic tensions in Israel and represents a formal challenge to Netanyahu's authority.",
+ "cat": "westbank",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz",
+   "name": "Drop Site News",
+   "url": "https://www.dropsitenews.com/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/netanyahu-israels-longest-serving-pm-looks-back-seat",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-07T16:12:57+00:00",
+ "dek": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796659813.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "bd1e4f9334",
+ "score": 47.91,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Eisenkot forms emergency government, challenging Netanyahu's grip on power"
+}

@@ -1,0 +1,33 @@
+{
+ "brief": "يطرح المركز الفلسطيني للإعلام أسئلة حول دور أنظمة الذكاء الاصطناعي في تحديد كيفية تغطية القضايا الفلسطينية وتقديمها للعالم. الدراسة تركز على من يملك القدرة على التأثير على خوارزميات هذه الأنظمة وتوجيهها بطرق تخدم روايات معينة على حساب أخرى.\n\nتثير الإشكالية أسئلة حول الحيادية والشفافية في معايير البرمجة والتدريب التي تحدد كيف تعالج محركات البحث والمنصات الرقمية الموضوعات المتعلقة بفلسطين، والتأثير المتزايد لهذه التكنولوجيا على تشكيل الرأي العام الدولي.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://palinfo.com/news/2026/12/07/1125823",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T18:54:42+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "/media/times-of-palestine-cover-news-ar.svg",
+ "lang": "ar",
+ "link": "https://palinfo.com/news/2026/12/07/1125823",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Graphic: Times of Palestine",
+  "licenseUrl": null,
+  "rightsBasis": "owned",
+  "source": "Times of Palestine"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "60314355e6",
+ "score": 49.77,
+ "source": "المركز الفلسطيني للإعلام",
+ "source_id": "tg-palinfo",
+ "source_url": "https://t.me/palinfo",
+ "title": "دراسة تفحص دور الذكاء الاصطناعي في تشكيل صورة فلسطين عالمياً"
+}
