@@ -6,13 +6,13 @@
    "article": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
-   "verified": true
+   "verified": false
   },
   {
-   "article": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0",
+   "article": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-seeks-expand-support-after-announcing-new-government",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-06T23:04:10+00:00",
@@ -31,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "d23adb9732",
- "score": 40.54,
+ "score": 40.34,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
