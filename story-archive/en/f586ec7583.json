@@ -6,13 +6,7 @@
    "article": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas",
    "name": "Mondoweiss",
    "url": "https://mondoweiss.net/",
-   "verified": true
-  },
-  {
-   "article": "http://www.democracynow.org/2026/12/4/west_bank_churches",
-   "name": "Democracy Now!",
-   "url": "https://www.democracynow.org/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-04T20:00:00+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "f586ec7583",
- "score": 34.66,
+ "score": 34.26,
  "source": "Mondoweiss",
  "source_id": "mondoweiss",
  "source_url": "https://mondoweiss.net/",
