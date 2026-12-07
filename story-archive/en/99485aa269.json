@@ -6,13 +6,13 @@
    "article": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": false
+   "verified": true
   },
   {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/we-survived-war-now-we-are-drowning-rain-gazas-displaced-face-winter",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": false
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-turns-1000-gaza-displacement-camps-disaster-areas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-07T09:16:45+00:00",
@@ -31,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "99485aa269",
- "score": 49.09,
+ "score": 48.91,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
