@@ -1,0 +1,39 @@
+{
+ "brief": "Rain storms have damaged more than 100,000 tents in Gaza, according to Middle East Eye, compounding hardship for Palestinians living under Israel's siege. The territory, home to nearly two million people, faces dire humanitarian conditions as displaced residents shelter in makeshift camps.\n\nTent settlements across Gaza offer minimal protection from weather. Israeli restrictions on the territory have constrained reconstruction efforts and aid delivery.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.middleeasteye.net/news/more-100000-tents-damaged-storms-gaza",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/rain-turns-1000-gaza-displacement-camps-disaster-areas",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-07T11:15:28+00:00",
+ "dek": "More than 100,000 tents damaged by rain storms in Gaza Submitted by MEE staff on Mon, 12/07/2026 - 10:42 Israel's siege on almost two million Palestinians in the beleaguered has led to dire conditions A man walks down a road flanked by rubble in Gaza City on…",
+ "dup_of": null,
+ "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261202__D98T36U__v2__MidRes__PalestinianIsraelGazaConflict.jpg.jpg?itok=RFyjpHpd",
+ "lang": "en",
+ "link": "https://www.middleeasteye.net/news/more-100000-tents-damaged-storms-gaza",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Middle East Eye",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.middleeasteye.net/news/more-100000-tents-damaged-storms-gaza"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "1dc96bbf3e",
+ "score": 61.62,
+ "source": "Middle East Eye",
+ "source_id": "mee",
+ "source_url": "https://www.middleeasteye.net/",
+ "title": "Rain storms damage over 100,000 tents in Gaza"
+}
