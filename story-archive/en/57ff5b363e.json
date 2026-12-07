@@ -1,0 +1,33 @@
+{
+ "brief": "Severe weather swept through Gaza this winter, damaging or flooding more than 100,000 tents that shelter displaced Palestinians, The Guardian reported. Local authorities declared over 1,000 camps disaster areas as high winds and heavy rain affected hundreds of thousands of residents across the territory.\n\nThe flooding and damage compounded an already dire humanitarian situation in Gaza, where the displacement crisis has left vast populations dependent on emergency shelter. No timeline for repairs or replacement tents was immediately available.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T18:07:21+00:00",
+ "dek": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced…",
+ "dup_of": null,
+ "image": "https://i.guim.co.uk/img/media/99e1233375f4889725444592e94ed5b46938893e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=10ea67707e530ae7142daca5c79a9ff5",
+ "lang": "en",
+ "link": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "The Guardian",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "57ff5b363e",
+ "score": 49.69,
+ "source": "The Guardian",
+ "source_id": "guardian",
+ "source_url": "https://www.theguardian.com/",
+ "title": "Winter storms damage over 100,000 tents sheltering Gazans"
+}
