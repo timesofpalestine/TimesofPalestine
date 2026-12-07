@@ -1,0 +1,51 @@
+{
+ "brief": "منخفض جوي عميق غمر خيام النازحين في غزة، بحسب وكالة شهاب، وحوّل المخيمات إلى مناطق منكوبة وسط آلاف الاستغاثات من السكان. يعاني الفلسطينيون النازحون من شروط معيشية حرجة بسبب تسرّب المياه إلى الخيام والبطانيات والفراش والأغطية.\n\nتفاقم الأزمة بسبب عجز حاد في معدات الإنقاذ والضخ وشح الوقود، ما منع السلطات والمنظمات من التعامل السريع مع الفيضانات. يعيش مئات الآلاف من الفلسطينيين في هذه المخيمات المكتظة في ظروف إنسانية متدهورة.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://shehabnews.net/ar/post?id=172081&slug=%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D9%8A%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B9%D8%AC%D8%B2-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9",
+   "name": "وكالة شهاب (حصري)",
+   "url": "https://shehabnews.com/",
+   "verified": true
+  },
+  {
+   "article": "https://felesteen.news/post/191699/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D8%A7%D8%AA-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A",
+   "name": "صحيفة فلسطين",
+   "url": "https://felesteen.news/",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/gazaalannet/85747",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": false
+  },
+  {
+   "article": "https://t.me/Palinfo/330738",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T06:24:00+00:00",
+ "dek": "منخفض جوي عميق يغرق خيام النازحين في غزة ويحوّل مخيماتهم إلى مناطق منكوبة وسط آلاف الاستغاثات وعجز حاد في معدات الإنقاذ وشح الوقود.",
+ "dup_of": null,
+ "image": "https://fsn1.your-objectstorage.com/shehab/uploads/2026/12/file_6b1651bb55c7c.webp",
+ "lang": "ar",
+ "link": "https://shehabnews.net/ar/post?id=172081&slug=%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D9%8A%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B9%D8%AC%D8%B2-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "وكالة شهاب (حصري)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://shehabnews.net/ar/post?id=172081&slug=%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D9%8A%D8%BA%D8%B1%D9%82-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B9%D8%AC%D8%B2-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "f77c8aba96",
+ "score": 49.18,
+ "source": "وكالة شهاب (حصري)",
+ "source_id": "shehab",
+ "source_url": "https://shehabnews.com/",
+ "title": "منخفض جوي يغمر مخيمات النازحين بغزة وسط أزمة إنقاذ"
+}

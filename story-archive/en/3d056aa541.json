@@ -1,0 +1,33 @@
+{
+ "brief": "Dozens of Israelis have reported repeated unauthorized deductions of 1,200 shekels from their credit cards through a compromised legitimate payment link, Shehab Wire reported. The coordinated attempts expose vulnerabilities in the electronic payment infrastructure and raise concerns about financial protection safeguards.\n\nThe fraudulent scheme highlights gaps in payment system security that criminals have weaponized to access cardholder information at scale. Investigators are examining how the legitimate payment gateway was compromised and whether additional accounts remain at risk.",
+ "cat": "economy",
+ "corroborating_sources": [
+  {
+   "article": "https://shehabnews.net/ar/post?id=172083&slug=%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-1200-%D8%B4%D9%8A%D9%83%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-07T06:56:19+00:00",
+ "dek": "Dozens of Israelis have reported repeated unauthorized deductions of 1,200 shekels from their credit cards through a compromised legitimate payment link, Shehab Wire reported.",
+ "dup_of": null,
+ "image": "https://fsn1.your-objectstorage.com/shehab/uploads/2026/12/file_6b1658e4a2ac9.webp",
+ "lang": "en",
+ "link": "https://shehabnews.net/ar/post?id=172083&slug=%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-1200-%D8%B4%D9%8A%D9%83%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Shehab Wire (EN)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://shehabnews.net/ar/post?id=172083&slug=%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-1200-%D8%B4%D9%8A%D9%83%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A%D8%A9"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "3d056aa541",
+ "score": 34.56,
+ "source": "Shehab Wire (EN)",
+ "source_id": "shehab-en",
+ "source_url": "https://shehabnews.com/",
+ "title": "Fraudsters exploit payment system to drain Israeli credit cards"
+}
