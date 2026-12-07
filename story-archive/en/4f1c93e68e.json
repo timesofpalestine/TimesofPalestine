@@ -6,13 +6,19 @@
    "article": "https://www.middleeasteye.net/live-blog/live-blog-update/one-dead-several-injured-gaza-after-building-damaged-israeli-bombardment",
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://electronicintifada.net/content/gazas-children-long-study-peace/51780",
+   "name": "Electronic Intifada",
+   "url": "https://electronicintifada.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-07T17:40:37+00:00",
  "dek": "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses A Palestinian woman died and several others were injured after a building, which had been previously compromised by Israeli bombardment, collapsed on refugees' tents in…",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-gaza-b.svg",
+ "image": "/media/times-of-palestine-cover-gaza.svg",
  "lang": "en",
  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/one-dead-several-injured-gaza-after-building-damaged-israeli-bombardment",
  "max_age_hours": 72,
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "4f1c93e68e",
- "score": 60.22,
+ "score": 59.87,
  "source": "Middle East Eye",
  "source_id": "mee",
  "source_url": "https://www.middleeasteye.net/",
