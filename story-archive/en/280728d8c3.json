@@ -6,7 +6,13 @@
    "article": "https://www.amnesty.org/en/latest/news/2026/12/ambassadors-conscience-wesam-hamada-al-haq-francesca-albanese-javier-bardem",
    "name": "Amnesty International",
    "url": "https://www.amnesty.org/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/amnesty-hands-rights-prize-critics-israels-gaza-war",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-07T23:01:00+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "280728d8c3",
- "score": 62.43,
+ "score": 62.34,
  "source": "Amnesty International",
  "source_id": "amnesty",
  "source_url": "https://www.amnesty.org/",
