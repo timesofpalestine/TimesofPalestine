@@ -6,7 +6,13 @@
    "article": "https://www.alquds.co.uk/%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a8%d8%b9%d8%af-39-%d8%b9%d8%a7%d9%85%d8%a7-%d8%b8%d8%b1%d9%88%d9%81-%d9%85%d8%aa%d8%b4%d8%a7%d8%a8%d9%87",
    "name": "القدس العربي",
    "url": "https://www.alquds.co.uk/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/AlQastalps/404623",
+   "name": "القسطل · تيليغرام",
+   "url": "https://t.me/AlQastalps",
+   "verified": true
   }
  ],
  "date": "2026-12-08T09:04:31+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "0e7928c53c",
- "score": 49.39,
+ "score": 49.06,
  "source": "القدس العربي",
  "source_id": "alqudsuk",
  "source_url": "https://www.alquds.co.uk/",

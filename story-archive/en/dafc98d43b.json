@@ -1,0 +1,51 @@
+{
+ "brief": "Gaza's government media office reported that winter conditions have caused nine deaths and damaged 120,000 tents across the territory, Shehab Wire reported. The crisis has affected approximately 500,000 displaced persons, the office said, as rescue equipment shortages hamper response efforts.\n\nThe winter catastrophe compounds the humanitarian emergency facing Gaza's displacement camps, where hundreds of thousands remain housed in temporary shelters vulnerable to severe weather.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://shehabnews.net/ar/post?id=172247&slug=%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88120-%D8%A3%D9%84%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1%D8%A9-%D9%88%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%86%D8%A7%D8%B2%D8%AD-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1",
+   "name": "Shehab Wire (EN)",
+   "url": "https://shehabnews.com/",
+   "verified": false
+  },
+  {
+   "article": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "verified": false
+  },
+  {
+   "article": "https://t.me/eyesonpal/54022",
+   "name": "Eye on Palestine",
+   "url": "https://t.me/eyesonpal",
+   "verified": true
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/wall-collapses-gaza-tents-amid-heavy-storms-killing-palestinian-woman",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": true
+  }
+ ],
+ "date": "2026-12-08T08:51:00+00:00",
+ "dek": "Gaza's government media office reported that winter conditions have caused nine deaths and damaged 120,000 tents across the territory, Shehab Wire reported.",
+ "dup_of": null,
+ "image": "https://fsn1.your-objectstorage.com/shehab/uploads/2026/12/file_6b16939fe1af7.webp",
+ "lang": "en",
+ "link": "https://shehabnews.net/ar/post?id=172247&slug=%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88120-%D8%A3%D9%84%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1%D8%A9-%D9%88%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%86%D8%A7%D8%B2%D8%AD-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Shehab Wire (EN)",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://shehabnews.net/ar/post?id=172247&slug=%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-9-%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D9%88120-%D8%A3%D9%84%D9%81-%D8%AE%D9%8A%D9%85%D8%A9-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1%D8%A9-%D9%88%D9%86%D8%B5%D9%81-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%86%D8%A7%D8%B2%D8%AD-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "dafc98d43b",
+ "score": 48.91,
+ "source": "Shehab Wire (EN)",
+ "source_id": "shehab-en",
+ "source_url": "https://shehabnews.com/",
+ "title": "Gaza winter crisis kills 9, damages 120,000 tents"
+}
