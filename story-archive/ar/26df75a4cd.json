@@ -6,7 +6,19 @@
    "article": "https://t.me/Arabi21News/431123",
    "name": "عربي21",
    "url": "https://t.me/arabi21news",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/Palinfo/330894",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/QudsN/756411",
+   "name": "شبكة قدس · تيليغرام",
+   "url": "https://t.me/QudsN",
+   "verified": true
   }
  ],
  "date": "2026-12-07T14:33:12+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "26df75a4cd",
- "score": 36.84,
+ "score": 36.53,
  "source": "عربي21",
  "source_id": "tg-arabi21",
  "source_url": "https://t.me/arabi21news",
