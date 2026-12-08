@@ -6,7 +6,13 @@
    "article": "https://shehabnews.net/ar/post?id=172273&slug=%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-185-%D8%A3%D9%84%D9%81-%D8%AC%D8%B1%D9%8A%D8%AD-%D9%88%D9%85%D8%B1%D9%8A%D8%B6-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D9%84%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-%D8%B7%D8%A8%D9%8A",
    "name": "وكالة شهاب (حصري)",
    "url": "https://shehabnews.com/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://www.aljazeera.net/news/2026/12/8/%d8%a3%d8%b7%d8%a8%d8%a7%d8%a1-%d8%a8%d9%84%d8%a7-%d8%ad%d8%af%d9%88%d8%af-18-%d8%a3%d9%84%d9%81%d8%a7-%d9%88500-%d9%85%d8%b1%d9%8a%d8%b6-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1%d9%88%d9%86?traffic_source=rss",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/",
+   "verified": true
   }
  ],
  "date": "2026-12-08T13:59:19+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "314a705bd1",
- "score": 62.55,
+ "score": 62.32,
  "source": "وكالة شهاب (حصري)",
  "source_id": "shehab",
  "source_url": "https://shehabnews.com/",
