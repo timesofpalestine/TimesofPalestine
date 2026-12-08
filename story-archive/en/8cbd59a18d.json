@@ -1,6 +1,6 @@
 {
- "brief": "The Latin Patriarchate of Jerusalem held a solemn Holy Mass for the Solemnity of All Saints at the Monastery of the Poor Claires, presided over by H.B. Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem. The liturgy marked the closure of the diocesan phase of a canonization cause.\n\nThe celebration brought together the faithful to honor all saints on the feast day dedicated to their memory, with the patriarch leading the solemn observance at the monastery.",
- "cat": "news",
+ "brief": "The Latin Patriarchate of Jerusalem announced plans for a solemn entrance to Bethlehem on Christmas Eve, maintaining the traditional ceremony marking the holiday's liturgical observance in the occupied West Bank.\n\nThe entrance forms part of the patriarchate's established Christmas celebrations in Bethlehem, where the Church of the Nativity stands as one of Christianity's holiest sites. The specific arrangements and timing for the procession were not detailed in the announcement.",
+ "cat": "westbank",
  "corroborating_sources": [
   {
    "article": "https://www.lpj.org/events",
@@ -9,10 +9,10 @@
    "verified": false
   }
  ],
- "date": "2026-11-03T11:09:44+00:00",
+ "date": "2026-12-08T08:38:39+00:00",
  "dek": "",
  "dup_of": null,
- "image": "/media/times-of-palestine-cover-news.svg",
+ "image": "/media/times-of-palestine-cover-westbank.svg",
  "lang": "en",
  "link": "https://www.lpj.org/events",
  "max_age_hours": 336,
@@ -22,12 +22,12 @@
   "rightsBasis": "owned",
   "source": "Times of Palestine"
  },
- "modified": "2026-11-03T11:09:44+00:00",
+ "modified": "2026-12-08T08:38:39+00:00",
  "original": false,
  "pid": "8cbd59a18d",
- "score": 49.98,
+ "score": 49.99,
  "source": "Latin Patriarchate of Jerusalem",
  "source_id": "lpj",
  "source_url": "https://www.lpj.org/",
- "title": "Cardinal Pizzaballa presides over All Saints Mass in Jerusalem"
+ "title": "Latin Patriarchate proceeds with Christmas Eve entrance to Bethlehem"
 }
