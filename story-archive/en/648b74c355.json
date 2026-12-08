@@ -6,19 +6,13 @@
    "article": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
    "name": "Al Jazeera English",
    "url": "https://www.aljazeera.com/",
-   "verified": true
+   "verified": false
   },
   {
-   "article": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+   "article": "https://www.theguardian.com/us-news/video/2026/dec/08/end-of-netanyahu-palestinians-stateside",
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz",
-   "name": "Drop Site News",
-   "url": "https://www.dropsitenews.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-08T07:28:35+00:00",
@@ -37,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "648b74c355",
- "score": 47.75,
+ "score": 47.51,
  "source": "Al Jazeera English",
  "source_id": "aje",
  "source_url": "https://www.aljazeera.com/",
