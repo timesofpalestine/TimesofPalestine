@@ -6,7 +6,19 @@
    "article": "https://t.me/QudsN/756396",
    "name": "شبكة قدس · تيليغرام",
    "url": "https://t.me/QudsN",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://t.me/AlQastalps/404623",
+   "name": "القسطل · تيليغرام",
+   "url": "https://t.me/AlQastalps",
+   "verified": true
+  },
+  {
+   "article": "https://t.me/Palinfo/330872",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
+   "verified": true
   }
  ],
  "date": "2026-12-08T07:19:12+00:00",
@@ -25,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "7a7f7120c0",
- "score": 49.45,
+ "score": 49.25,
  "source": "شبكة قدس · تيليغرام",
  "source_id": "tg-qudsn",
  "source_url": "https://t.me/QudsN",
