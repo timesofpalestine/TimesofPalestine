@@ -6,13 +6,7 @@
    "article": "https://www.pbc.ps/a-132",
    "name": "تلفزيون فلسطين",
    "url": "https://www.pbc.ps/",
-   "verified": true
-  },
-  {
-   "article": "https://felesteen.news/post/191787/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%B3%D8%B9-%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%AD%D9%85%D9%8A%D8%A9-%D8%B9%D9%8A%D9%86-%D9%81%D8%B4%D8%AE%D8%A9-%D8%A8387-%D8%AF%D9%88%D9%86%D9%85%D8%A7-%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
-   "name": "صحيفة فلسطين",
-   "url": "https://felesteen.news/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-07T18:06:04+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "0bd73bb575",
- "score": 40.79,
+ "score": 40.47,
  "source": "تلفزيون فلسطين",
  "source_id": "pbc",
  "source_url": "https://www.pbc.ps/",
