@@ -1,0 +1,33 @@
+{
+ "brief": "A pro-Palestine activist smashed windows at a London factory supplying arms to Israel, Al Jazeera English reported. The protester, affiliated with People Against Genocide, used a hammer on a rope to break the glass.\n\nThe incident reflects ongoing activism against military support for Israel amid the conflict in Gaza. No other details about the factory, timing, or aftermath were provided.",
+ "cat": "news",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-08T22:23:32+00:00",
+ "dek": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796768593.jpg?resize=1920%2C1080&quality=80",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "ca42a9327f",
+ "score": 49.6,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Pro-Palestine activist shatters windows at London arms factory"
+}
