@@ -6,13 +6,7 @@
    "article": "https://t.me/Arabi21News/431123",
    "name": "عربي21",
    "url": "https://t.me/arabi21news",
-   "verified": true
-  },
-  {
-   "article": "https://t.me/Palinfo/330894",
-   "name": "المركز الفلسطيني للإعلام",
-   "url": "https://t.me/palinfo",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-07T14:33:12+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "26df75a4cd",
- "score": 34.8,
+ "score": 34.48,
  "source": "عربي21",
  "source_id": "tg-arabi21",
  "source_url": "https://t.me/arabi21news",
