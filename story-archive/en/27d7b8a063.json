@@ -1,0 +1,33 @@
+{
+ "brief": "A New York City museum withdrew from hosting an event for a book about the Israel lobby, according to the Quincy Institute. The last-minute cancellation came as the institution faced pressure over the planned discussion. No details were provided regarding the museum's stated reasons for the withdrawal or the specific nature of the pressure applied.\n\nThe book event was scheduled to take place at the museum before organizers found alternative hosting arrangements. The incident raises questions about institutional hesitancy to host discussions on contentious topics related to Israel's political influence in the United States.",
+ "cat": "research",
+ "corroborating_sources": [
+  {
+   "article": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book",
+   "name": "Quincy Institute",
+   "url": "https://quincyinst.org/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-08T20:54:03+00:00",
+ "dek": "",
+ "dup_of": null,
+ "image": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-1155987346-e1796750271851.jpg?fit=3594%2C1800&w=2048",
+ "lang": "en",
+ "link": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book",
+ "max_age_hours": 1080,
+ "media": {
+  "credit": "Quincy Institute",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "27d7b8a063",
+ "score": 71.98,
+ "source": "Quincy Institute",
+ "source_id": "quincy",
+ "source_url": "https://quincyinst.org/",
+ "title": "NYC museum cancels Israel lobby book event at last minute"
+}

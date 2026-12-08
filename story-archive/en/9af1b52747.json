@@ -15,16 +15,16 @@
    "verified": true
   },
   {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-woman-killed-storm-hit-wall-collapses-tents-gaza",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
-  },
-  {
    "article": "https://www.al-monitor.com/originals/2026/12/gaza-floods-affect-220k-displaced-palestinians-woman-dies-wall-collapse",
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
+  },
+  {
+   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/who-warns-over-950000-gazans-live-flood-prone-displacement-sites",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": false
   },
   {
    "article": "https://t.me/eyesonpal/54031",
@@ -49,7 +49,7 @@
  "modified": null,
  "original": false,
  "pid": "9af1b52747",
- "score": 48.75,
+ "score": 48.37,
  "source": "Shehab Wire (EN)",
  "source_id": "shehab-en",
  "source_url": "https://shehabnews.com/",
