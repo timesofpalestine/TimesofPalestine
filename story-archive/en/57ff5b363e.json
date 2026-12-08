@@ -13,6 +13,12 @@
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
    "verified": true
+  },
+  {
+   "article": "https://www.al-monitor.com/originals/2026/12/gaza-floods-affect-220k-displaced-palestinians-woman-dies-wall-collapse",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-07T18:07:21+00:00",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "57ff5b363e",
- "score": 33.14,
+ "score": 32.92,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
