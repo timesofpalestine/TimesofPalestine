@@ -9,15 +9,21 @@
    "verified": false
   },
   {
-   "article": "https://felesteen.news/post/191791/%D8%A3%D9%88%D9%86%D8%B1%D9%88%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AE%D8%B7%D9%88%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
-   "name": "صحيفة فلسطين",
-   "url": "https://felesteen.news/",
+   "article": "https://t.me/Palinfo/330856",
+   "name": "المركز الفلسطيني للإعلام",
+   "url": "https://t.me/palinfo",
    "verified": false
+  },
+  {
+   "article": "https://t.me/gazaalannet/85773",
+   "name": "غزة الآن · تيليغرام",
+   "url": "https://t.me/gazaalannet",
+   "verified": true
   }
  ],
  "date": "2026-12-07T16:18:00+00:00",
  "dek": "تزامناً مع استمرار القصف الإسرائيلي، يفاقم المنخفض الجوي معاناة النازحين في قطاع غزة، بعدما تضررت عشرات آلاف الخيام، وسط تحذيرات من السيول وانهيار المباني وطفح مياه الصرف الصحي.",
- "dup_of": "534993b047",
+ "dup_of": null,
  "image": "https://fsn1.your-objectstorage.com/qudsn/uploads/2026/12/file_6b16dc6999301.webp",
  "lang": "ar",
  "link": "https://qudsn.co/post?id=219304&slug=%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9",
@@ -31,7 +37,7 @@
  "modified": null,
  "original": false,
  "pid": "6e21da5137",
- "score": 61.18,
+ "score": 54.42,
  "source": "شبكة قدس الإخبارية",
  "source_id": "qudsn",
  "source_url": "https://qudsn.co/",
