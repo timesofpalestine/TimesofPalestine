@@ -1,0 +1,33 @@
+{
+ "brief": "Al Jazeera English reports that Benjamin Netanyahu's time as prime minister has left Israel significantly altered, marked by the ascendancy of far-right political forces and the ongoing military conflict in Gaza. The outlet cites the prime minister's role in enabling rightward shifts within Israeli politics while overseeing military operations in the Palestinian territory.\n\nThe report suggests these developments represent structural changes to Israeli society and governance that will extend beyond Netanyahu's time in office. The implications of both the political realignment and the Gaza campaign remain subjects of ongoing analysis within Israel and internationally.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-09T08:26:31+00:00",
+ "dek": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed…",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26336494694626-1796603150.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "25b2410482",
+ "score": 49.13,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Netanyahu's tenure leaves Israel transformed by far-right rise and Gaza war"
+}
