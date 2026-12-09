@@ -7,6 +7,12 @@
    "name": "Al-Monitor",
    "url": "https://www.al-monitor.com/",
    "verified": false
+  },
+  {
+   "article": "https://www.middleeasteye.net/news/ben-gvir-vows-protests-steroids-eisenkot-nears-netanyahu-ouster",
+   "name": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/",
+   "verified": false
   }
  ],
  "date": "2026-12-09T14:30:22+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "032b9f14a2",
- "score": 78.28,
+ "score": 77.9,
  "source": "Al-Monitor",
  "source_id": "almonitor",
  "source_url": "https://www.al-monitor.com/",
