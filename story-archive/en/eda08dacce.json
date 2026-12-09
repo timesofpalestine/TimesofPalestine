@@ -6,13 +6,7 @@
    "article": "https://www.middleeasteye.net/news/israel-re-arrests-palestinian-leader-khalida-jarrar-sweeping-west-bank-crackdown",
    "name": "Middle East Eye",
    "url": "https://www.middleeasteye.net/",
-   "verified": true
-  },
-  {
-   "article": "https://www.al-monitor.com/originals/2026/12/israel-re-arrests-prominent-palestinian-leftist-academic",
-   "name": "Al-Monitor",
-   "url": "https://www.al-monitor.com/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-09T12:58:14+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "eda08dacce",
- "score": 60.12,
+ "score": 59.82,
  "source": "Middle East Eye",
  "source_id": "mee",
  "source_url": "https://www.middleeasteye.net/",
