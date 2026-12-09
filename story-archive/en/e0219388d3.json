@@ -1,0 +1,33 @@
+{
+ "brief": "Reporters Without Borders said a 20-year low in journalist fatalities obscures continued dangers to press freedom worldwide, according to Al Jazeera English. The press freedom NGO highlighted the \"staggering\" number of journalists killed in Gaza over previous years, suggesting that a year-on-year decrease masks underlying vulnerabilities in conflict zones and authoritarian regions.\n\nThe organization noted that overall statistics can conceal risks concentrated in specific areas. Journalists face threats ranging from direct violence to detention, harassment, and self-censorship enforced by state and non-state actors.",
+ "cat": "gaza",
+ "corroborating_sources": [
+  {
+   "article": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+   "name": "Al Jazeera English",
+   "url": "https://www.aljazeera.com/",
+   "verified": false
+  }
+ ],
+ "date": "2026-12-09T10:49:38+00:00",
+ "dek": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+ "dup_of": null,
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18ffde1e-1796800478.jpg?resize=1920%2C1440",
+ "lang": "en",
+ "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+ "max_age_hours": 72,
+ "media": {
+  "credit": "Al Jazeera English",
+  "licenseUrl": null,
+  "rightsBasis": "source-hosted",
+  "source": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
+ },
+ "modified": null,
+ "original": false,
+ "pid": "e0219388d3",
+ "score": 63.67,
+ "source": "Al Jazeera English",
+ "source_id": "aje",
+ "source_url": "https://www.aljazeera.com/",
+ "title": "Press freedom group warns declining journalist deaths mask persistent global threats"
+}
