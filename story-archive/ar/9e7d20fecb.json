@@ -6,7 +6,13 @@
    "article": "https://www.aljazeera.net/sport/2026/12/9/%d9%85%d8%b9%d8%a7%d9%86%d8%a7%d8%a9-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9-%d8%aa%d8%b4%d8%b9%d9%84-%d8%ad%d8%b1%d8%a8%d8%a7-%d9%83%d9%84%d8%a7%d9%85%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86?traffic_source=rss",
    "name": "الجزيرة نت",
    "url": "https://www.aljazeera.net/",
-   "verified": false
+   "verified": true
+  },
+  {
+   "article": "https://shehabnews.net/ar/post?id=172417&slug=%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9-%D8%AA%D8%B6%D8%B9-%D9%84%D9%88%D9%8A%D8%B3-%D9%87%D8%A7%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83",
+   "name": "وكالة شهاب (حصري)",
+   "url": "https://shehabnews.com/",
+   "verified": true
   }
  ],
  "date": "2026-12-09T07:48:01+00:00",
@@ -25,7 +31,7 @@
  "modified": null,
  "original": false,
  "pid": "9e7d20fecb",
- "score": 47.25,
+ "score": 46.8,
  "source": "الجزيرة نت",
  "source_id": "aja",
  "source_url": "https://www.aljazeera.net/",
