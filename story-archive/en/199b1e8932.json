@@ -6,13 +6,7 @@
    "article": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
    "name": "The Guardian",
    "url": "https://www.theguardian.com/",
-   "verified": true
-  },
-  {
-   "article": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-master-political-comeback-will-time-be-different",
-   "name": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/",
-   "verified": true
+   "verified": false
   }
  ],
  "date": "2026-12-10T20:24:24+00:00",
@@ -31,7 +25,7 @@
  "modified": null,
  "original": false,
  "pid": "199b1e8932",
- "score": 65.94,
+ "score": 65.62,
  "source": "The Guardian",
  "source_id": "guardian",
  "source_url": "https://www.theguardian.com/",
