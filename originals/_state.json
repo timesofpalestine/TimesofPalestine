@@ -99,6 +99,6 @@
   "israelipress-siege-method-hebrew-reporting": "2026-11-01T05:11:55.361576+00:00",
   "gaza-prosthetics-technicians-cohort": "2026-12-01T05:15:05.870852+00:00"
  },
- "last_attempt": "2026-12-12T05:03:28.564497+00:00",
- "error": "stage failed (OrganizationOnHoldError: 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a25c49-422d-7662-bb1b-959a7578775d) (error_code: organization_on_hold, request_id: req_011ChwFGH2UchPDv3UXJ4WeY, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n})"
+ "last_attempt": "2026-12-12T05:24:55.870750+00:00",
+ "error": "stage failed (OrganizationOnHoldError: 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a25c49-422d-7662-bb1b-959a7578775d) (error_code: organization_on_hold, request_id: req_011ChwGuAoZs5dt4a9esKXre, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n})"
 }
